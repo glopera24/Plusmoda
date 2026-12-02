@@ -1,0 +1,7123 @@
+[
+ {
+  "id": "morelly-bl-422",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 422",
+  "name": "ROSALIA",
+  "names_read": [
+   "ROSALIA"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p02-catalogo.webp",
+  "images": [
+   {
+    "page": 2,
+    "catalog": "images/morelly/morelly-p02-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 65000,
+    "look_with": [
+     "PL 066 BARU"
+    ]
+   }
+  ],
+  "catalogPages": [
+   2
+  ],
+  "appearances": [
+   {
+    "page": 2,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2233,
+     399,
+     2769,
+     820
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-066",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 066",
+  "name": "BARU",
+  "names_read": [
+   "BARU"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Rayón, nylon",
+  "materials_seen": [
+   "Rayón, nylon"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p08-limpia.webp",
+  "images": [
+   {
+    "page": 2,
+    "catalog": "images/morelly/morelly-p02-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 422 ROSALIA"
+    ]
+   },
+   {
+    "page": 3,
+    "catalog": "images/morelly/morelly-p03-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 190 PICASSO"
+    ]
+   },
+   {
+    "page": 8,
+    "catalog": "images/morelly/morelly-p08-catalogo.webp",
+    "clean": "images/morelly/morelly-p08-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BD 306 RED"
+    ]
+   }
+  ],
+  "catalogPages": [
+   2,
+   3,
+   8
+  ],
+  "appearances": [
+   {
+    "page": 2,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2514,
+     1051,
+     3088
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 3,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     1863,
+     1868,
+     2768,
+     2296
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 8,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2440,
+     1051,
+     2868
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-190",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 190",
+  "name": "PICASSO",
+  "names_read": [
+   "PICASSO"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p03-catalogo.webp",
+  "images": [
+   {
+    "page": 3,
+    "catalog": "images/morelly/morelly-p03-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 80000,
+    "look_with": [
+     "PL 066 BARU"
+    ]
+   }
+  ],
+  "catalogPages": [
+   3
+  ],
+  "appearances": [
+   {
+    "page": 3,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 22",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     480,
+     928,
+     902
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-426-zari",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 426",
+  "name": "ZARI",
+  "names_read": [
+   "ZARI"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, algodón",
+  "materials_seen": [
+   "Ojalillo, algodón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p04-limpia.webp",
+  "images": [
+   {
+    "page": 4,
+    "catalog": "images/morelly/morelly-p04-catalogo.webp",
+    "clean": "images/morelly/morelly-p04-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   4
+  ],
+  "appearances": [
+   {
+    "page": 4,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Ojalillo, algodón",
+    "colors_text": "varios",
+    "label_box": [
+     2369,
+     656,
+     2767,
+     1078
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "reference_shared_by_different_products",
+    "detail": "La misma referencia aparece con otro nombre en otra página; se registran como productos distintos"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-392",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 392",
+  "name": "GLENDA",
+  "names_read": [
+   "GLENDA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "RIB spandex",
+  "materials_seen": [
+   "RIB spandex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p05-catalogo.webp",
+  "images": [
+   {
+    "page": 5,
+    "catalog": "images/morelly/morelly-p05-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   5
+  ],
+  "appearances": [
+   {
+    "page": 5,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "RIB spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     864,
+     2769,
+     1286
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-445",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 445",
+  "name": "TAMARA",
+  "names_read": [
+   "TAMARA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Seda fría con textura",
+  "materials_seen": [
+   "Seda fría con textura"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p06-limpia.webp",
+  "images": [
+   {
+    "page": 6,
+    "catalog": "images/morelly/morelly-p06-catalogo.webp",
+    "clean": "images/morelly/morelly-p06-limpia.webp",
+    "clean_status": "ok_ajustada",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   6
+  ],
+  "appearances": [
+   {
+    "page": 6,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "Seda fría con textura",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     944,
+     881,
+     1365
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-436",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 436",
+  "name": "LUCIA",
+  "names_read": [
+   "LUCIA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 26",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p07-catalogo.webp",
+  "images": [
+   {
+    "page": 7,
+    "catalog": "images/morelly/morelly-p07-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 034 CANELON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   7
+  ],
+  "appearances": [
+   {
+    "page": 7,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 26",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     519,
+     1051,
+     950
+    ],
+    "manual_fix": [
+     "material"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-034",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 034",
+  "name": "CANELON",
+  "names_read": [
+   "CANELON"
+  ],
+  "price": 99000,
+  "prices_seen": [
+   99000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p09-limpia.webp",
+  "images": [
+   {
+    "page": 7,
+    "catalog": "images/morelly/morelly-p07-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 436 LUCIA"
+    ]
+   },
+   {
+    "page": 9,
+    "catalog": "images/morelly/morelly-p09-catalogo.webp",
+    "clean": "images/morelly/morelly-p09-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 435 ARABIA"
+    ]
+   },
+   {
+    "page": 10,
+    "catalog": "images/morelly/morelly-p10-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 140 ANTIOQUIA"
+    ]
+   },
+   {
+    "page": 34,
+    "catalog": "images/morelly/morelly-p34-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BD 437 POP"
+    ]
+   }
+  ],
+  "catalogPages": [
+   7,
+   9,
+   10,
+   34
+  ],
+  "appearances": [
+   {
+    "page": 7,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     2728,
+     2768,
+     3162
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 9,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2148,
+     1049,
+     2569
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 10,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2676,
+     1049,
+     3116
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 34,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     2659,
+     2768,
+     3118
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "material_ocr_noise_removed",
+    "detail": [
+     "ALAS",
+     "ESPN",
+     "ORI",
+     "TONE",
+     "ati"
+    ]
+   },
+   {
+    "type": "repeated_reference",
+    "detail": "4 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-306",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 306",
+  "name": "RED",
+  "names_read": [
+   "RED"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Tejido de punto spandex",
+  "materials_seen": [
+   "Tejido de punto spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p08-limpia.webp",
+  "images": [
+   {
+    "page": 8,
+    "catalog": "images/morelly/morelly-p08-catalogo.webp",
+    "clean": "images/morelly/morelly-p08-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 066 BARU"
+    ]
+   },
+   {
+    "page": 40,
+    "catalog": "images/morelly/morelly-p40-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "CH 508 ANIS"
+    ]
+   },
+   {
+    "page": 77,
+    "catalog": "images/morelly/morelly-p77-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "CJ 203 BAHAMAS"
+    ]
+   }
+  ],
+  "catalogPages": [
+   8,
+   40,
+   77
+  ],
+  "appearances": [
+   {
+    "page": 8,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido de punto spandex",
+    "colors_text": "varios",
+    "label_box": [
+     2369,
+     410,
+     2766,
+     832
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 40,
+    "slot": 2,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido de punto spandex",
+    "colors_text": "varios",
+    "label_box": [
+     2369,
+     646,
+     2766,
+     1068
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 77,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido de punto, spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     402,
+     921,
+     838
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-435",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 435",
+  "name": "ARABIA",
+  "names_read": [
+   "ARABIA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p09-limpia.webp",
+  "images": [
+   {
+    "page": 9,
+    "catalog": "images/morelly/morelly-p09-catalogo.webp",
+    "clean": "images/morelly/morelly-p09-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 034 CANELON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   9
+  ],
+  "appearances": [
+   {
+    "page": 9,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2269,
+     292,
+     2769,
+     713
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-140",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 140",
+  "name": "ANTIOQUIA",
+  "names_read": [
+   "ANTIOQUIA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Bengalina",
+  "materials_seen": [
+   "Bengalina"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p10-catalogo.webp",
+  "images": [
+   {
+    "page": 10,
+    "catalog": "images/morelly/morelly-p10-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 034 CANELON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   10
+  ],
+  "appearances": [
+   {
+    "page": 10,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 24",
+    "material": "Bengalina",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     1088,
+     2769,
+     1510
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-397",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 397",
+  "name": "JOSEFINA",
+  "names_read": [
+   "JOSEFINA"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p11-limpia.webp",
+  "images": [
+   {
+    "page": 11,
+    "catalog": "images/morelly/morelly-p11-catalogo.webp",
+    "clean": "images/morelly/morelly-p11-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 65000,
+    "look_with": [
+     "PL 027 PARIS"
+    ]
+   }
+  ],
+  "catalogPages": [
+   11
+  ],
+  "appearances": [
+   {
+    "page": 11,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2214,
+     342,
+     2769,
+     764
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-027",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 027",
+  "name": "PARIS",
+  "names_read": [
+   "PARIS"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 26",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p11-limpia.webp",
+  "images": [
+   {
+    "page": 11,
+    "catalog": "images/morelly/morelly-p11-catalogo.webp",
+    "clean": "images/morelly/morelly-p11-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 397 JOSEFINA"
+    ]
+   },
+   {
+    "page": 19,
+    "catalog": "images/morelly/morelly-p19-catalogo.webp",
+    "clean": "images/morelly/morelly-p19-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 233 MARCELA"
+    ]
+   },
+   {
+    "page": 49,
+    "catalog": "images/morelly/morelly-p49-catalogo.webp",
+    "clean": "images/morelly/morelly-p49-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 339 MIAMI"
+    ]
+   }
+  ],
+  "catalogPages": [
+   11,
+   19,
+   49
+  ],
+  "appearances": [
+   {
+    "page": 11,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 26",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2157,
+     476,
+     2578
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 19,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 26",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2598,
+     1049,
+     3033
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 49,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 26",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     1872,
+     2891,
+     2766,
+     3016
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-444",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 444",
+  "name": "MILAGRO",
+  "names_read": [
+   "MILAGRO"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "RIB spandex",
+  "materials_seen": [
+   "RIB spandex"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p12-catalogo.webp",
+  "images": [
+   {
+    "page": 12,
+    "catalog": "images/morelly/morelly-p12-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   12
+  ],
+  "appearances": [
+   {
+    "page": 12,
+    "slot": 90,
+    "price": 60000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "RIB spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1900,
+     400,
+     2800,
+     900
+    ],
+    "manual_fix": [
+     "etiqueta_manual"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-388",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 388",
+  "name": "GIGANTE",
+  "names_read": [
+   "GIGANTE"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Algodón",
+  "materials_seen": [
+   "Algodón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p13-catalogo.webp",
+  "images": [
+   {
+    "page": 13,
+    "catalog": "images/morelly/morelly-p13-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   13
+  ],
+  "appearances": [
+   {
+    "page": 13,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Algodón",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     812,
+     2766,
+     1271
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-428",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 428",
+  "name": "YURY",
+  "names_read": [
+   "YURY"
+  ],
+  "price": 55000,
+  "prices_seen": [
+   55000
+  ],
+  "currency": "COP",
+  "material": "Tejido plano con textura, poliester",
+  "materials_seen": [
+   "Tejido plano con textura, poliester"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p14-catalogo.webp",
+  "images": [
+   {
+    "page": 14,
+    "catalog": "images/morelly/morelly-p14-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 55000,
+    "look_with": [
+     "PL 062 SILA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   14
+  ],
+  "appearances": [
+   {
+    "page": 14,
+    "slot": 1,
+    "price": 55000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido plano con textura, poliester",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     27,
+     1047,
+     704
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-062",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 062",
+  "name": "SILA",
+  "names_read": [
+   "SILA"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Bengalina spandex",
+  "materials_seen": [
+   "Bengalina spandex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p14-catalogo.webp",
+  "images": [
+   {
+    "page": 14,
+    "catalog": "images/morelly/morelly-p14-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 428 YURY"
+    ]
+   }
+  ],
+  "catalogPages": [
+   14
+  ],
+  "appearances": [
+   {
+    "page": 14,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Bengalina spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1851,
+     1941,
+     2769,
+     2374
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-432",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 432",
+  "name": "ALI",
+  "names_read": [
+   "ALI"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Tejido plano, poliester",
+  "materials_seen": [
+   "Tejido plano, poliester"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p15-limpia.webp",
+  "images": [
+   {
+    "page": 15,
+    "catalog": "images/morelly/morelly-p15-catalogo.webp",
+    "clean": "images/morelly/morelly-p15-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   15
+  ],
+  "appearances": [
+   {
+    "page": 15,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido plano, poliester",
+    "colors_text": "varios",
+    "label_box": [
+     2369,
+     736,
+     2767,
+     1158
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-334",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 334",
+  "name": "SARAI",
+  "names_read": [
+   "SARAI"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Mallatex",
+  "materials_seen": [
+   "Mallatex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p16-limpia.webp",
+  "images": [
+   {
+    "page": 16,
+    "catalog": "images/morelly/morelly-p16-catalogo.webp",
+    "clean": "images/morelly/morelly-p16-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   },
+   {
+    "page": 62,
+    "catalog": "images/morelly/morelly-p62-catalogo.webp",
+    "clean": "images/morelly/morelly-p62-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   16,
+   62
+  ],
+  "appearances": [
+   {
+    "page": 16,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Mallatex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     1813,
+     486,
+     2235
+    ],
+    "manual_fix": [
+     "material",
+     "sizes"
+    ]
+   },
+   {
+    "page": 62,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Mallatex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     351,
+     486,
+     772
+    ],
+    "manual_fix": [
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-423",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 423",
+  "name": "ROY",
+  "names_read": [
+   "ROY"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   60000,
+   70000
+  ],
+  "currency": "COP",
+  "material": "Mallatex",
+  "materials_seen": [
+   "Mallatex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p53-limpia.webp",
+  "images": [
+   {
+    "page": 17,
+    "catalog": "images/morelly/morelly-p17-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 061 ROSITA"
+    ]
+   },
+   {
+    "page": 53,
+    "catalog": "images/morelly/morelly-p53-catalogo.webp",
+    "clean": "images/morelly/morelly-p53-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 023 POMELO"
+    ]
+   }
+  ],
+  "catalogPages": [
+   17,
+   53
+  ],
+  "appearances": [
+   {
+    "page": 17,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "Mallatex",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     415,
+     2770,
+     837
+    ],
+    "manual_fix": [
+     "material",
+     "sizes"
+    ]
+   },
+   {
+    "page": 53,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 24",
+    "material": "Mallatex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     369,
+     448,
+     790
+    ],
+    "manual_fix": [
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+   },
+   {
+    "type": "price_resolved_by_business",
+    "detail": {
+     "precio": 70000,
+     "valores_vistos": [
+      60000,
+      70000
+     ],
+     "fecha": "2026-11-29",
+     "nota": "Precio confirmado por el negocio el 2026-11-29 entre los valores impresos en el catálogo. Las demás apariciones conservan su página y su fotografía."
+    }
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "precio_validado_por_el_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-061",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 061",
+  "name": "ROSITA",
+  "names_read": [
+   "ROSITA"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Tejido de punto con textura, spandex",
+  "materials_seen": [
+   "Tejido de punto con textura, spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p17-catalogo.webp",
+  "images": [
+   {
+    "page": 17,
+    "catalog": "images/morelly/morelly-p17-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 423 ROY"
+    ]
+   }
+  ],
+  "catalogPages": [
+   17
+  ],
+  "appearances": [
+   {
+    "page": 17,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido de punto con textura, spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2808,
+     1051,
+     3383
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-430",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 430",
+  "name": "CAROL",
+  "names_read": [
+   "CAROL"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Blonda, tejido de punto",
+  "materials_seen": [
+   "Blonda, tejido de punto"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p18-limpia.webp",
+  "images": [
+   {
+    "page": 18,
+    "catalog": "images/morelly/morelly-p18-catalogo.webp",
+    "clean": "images/morelly/morelly-p18-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   18
+  ],
+  "appearances": [
+   {
+    "page": 18,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Blonda, tejido de punto",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     612,
+     536,
+     1034
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-233",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 233",
+  "name": "MARCELA",
+  "names_read": [
+   "MARCELA"
+  ],
+  "price": 30000,
+  "prices_seen": [
+   30000
+  ],
+  "currency": "COP",
+  "material": "RIB, blonda",
+  "materials_seen": [
+   "RIB, blonda"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p19-limpia.webp",
+  "images": [
+   {
+    "page": 19,
+    "catalog": "images/morelly/morelly-p19-catalogo.webp",
+    "clean": "images/morelly/morelly-p19-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 30000,
+    "look_with": [
+     "PL 027 PARIS"
+    ]
+   }
+  ],
+  "catalogPages": [
+   19
+  ],
+  "appearances": [
+   {
+    "page": 19,
+    "slot": 1,
+    "price": 30000,
+    "sizes_text": "10 a 24",
+    "material": "RIB, blonda",
+    "colors_text": "varios",
+    "label_box": [
+     2192,
+     670,
+     2769,
+     1092
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "atypical_price_verify",
+    "detail": "Precio muy por debajo del resto de la colección; confirmar contra el catálogo impreso"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-154",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 154",
+  "name": "MARINILLA",
+  "names_read": [
+   "MARINILLA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p20-catalogo.webp",
+  "images": [
+   {
+    "page": 20,
+    "catalog": "images/morelly/morelly-p20-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   20
+  ],
+  "appearances": [
+   {
+    "page": 20,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     1861,
+     560,
+     2769,
+     982
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bs-602",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BS 602",
+  "name": "ELENA",
+  "names_read": [
+   "ELENA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Nylon spandex",
+  "materials_seen": [
+   "Nylon spandex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p21-catalogo.webp",
+  "images": [
+   {
+    "page": 21,
+    "catalog": "images/morelly/morelly-p21-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 049 FRANCIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   21
+  ],
+  "appearances": [
+   {
+    "page": 21,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "Nylon spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     462,
+     1051,
+     945
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "prefix_unusual",
+    "detail": "El prefijo BS no coincide con los demás (BL/BD); confirmar contra el catálogo impreso"
+   },
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-049",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 049",
+  "name": "FRANCIA",
+  "names_read": [
+   "FRANCIA"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p38-limpia.webp",
+  "images": [
+   {
+    "page": 21,
+    "catalog": "images/morelly/morelly-p21-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BS 602 ELENA"
+    ]
+   },
+   {
+    "page": 38,
+    "catalog": "images/morelly/morelly-p38-catalogo.webp",
+    "clean": "images/morelly/morelly-p38-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 438 ARLET"
+    ]
+   },
+   {
+    "page": 54,
+    "catalog": "images/morelly/morelly-p54-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 403 SALLE"
+    ]
+   },
+   {
+    "page": 60,
+    "catalog": "images/morelly/morelly-p60-catalogo.webp",
+    "clean": "images/morelly/morelly-p60-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 407 LOTO"
+    ]
+   }
+  ],
+  "catalogPages": [
+   21,
+   38,
+   54,
+   60
+  ],
+  "appearances": [
+   {
+    "page": 21,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2225,
+     2449,
+     2769,
+     2871
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 38,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": null,
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   },
+   {
+    "page": 54,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     2922,
+     2767,
+     3192
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   },
+   {
+    "page": 60,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2706,
+     595,
+     3128
+    ],
+    "manual_fix": [
+     "name",
+     "number",
+     "prefix"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "4 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-399",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 399",
+  "name": "ASYA",
+  "names_read": [
+   "ASYA"
+  ],
+  "price": 85000,
+  "prices_seen": [
+   85000
+  ],
+  "currency": "COP",
+  "material": "Poli algodón spandex",
+  "materials_seen": [
+   "Poli algodón spandex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p22-catalogo.webp",
+  "images": [
+   {
+    "page": 22,
+    "catalog": "images/morelly/morelly-p22-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 85000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   22
+  ],
+  "appearances": [
+   {
+    "page": 22,
+    "slot": 1,
+    "price": 85000,
+    "sizes_text": "10 a 24",
+    "material": "Poli algodón spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     680,
+     1051,
+     1106
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-269",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 269",
+  "name": "GINGER",
+  "names_read": [
+   "GINGER"
+  ],
+  "price": 85000,
+  "prices_seen": [
+   85000
+  ],
+  "currency": "COP",
+  "material": "Satín spandex",
+  "materials_seen": [
+   "Satín spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p23-catalogo.webp",
+  "images": [
+   {
+    "page": 23,
+    "catalog": "images/morelly/morelly-p23-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 85000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   23
+  ],
+  "appearances": [
+   {
+    "page": 23,
+    "slot": 1,
+    "price": 85000,
+    "sizes_text": "10 a 22",
+    "material": "Satín spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     1494,
+     2769,
+     2049
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-273",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 273",
+  "name": "GAZA",
+  "names_read": [
+   "GAZA"
+  ],
+  "price": 85000,
+  "prices_seen": [
+   85000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p24-catalogo.webp",
+  "images": [
+   {
+    "page": 24,
+    "catalog": "images/morelly/morelly-p24-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 85000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   24
+  ],
+  "appearances": [
+   {
+    "page": 24,
+    "slot": 1,
+    "price": 85000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     1017,
+     1049,
+     1451
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-409",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 409",
+  "name": "TURQUESA",
+  "names_read": [
+   "TURQUESA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p65-limpia.webp",
+  "images": [
+   {
+    "page": 25,
+    "catalog": "images/morelly/morelly-p25-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   },
+   {
+    "page": 65,
+    "catalog": "images/morelly/morelly-p65-catalogo.webp",
+    "clean": "images/morelly/morelly-p65-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   25,
+   65
+  ],
+  "appearances": [
+   {
+    "page": 25,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     634,
+     663,
+     1056
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 65,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2157,
+     1002,
+     2769,
+     1423
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-303",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 303",
+  "name": "MISTERIO",
+  "names_read": [
+   "MISTERIO"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Popelina spandex",
+  "materials_seen": [
+   "Popelina spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p26-limpia.webp",
+  "images": [
+   {
+    "page": 26,
+    "catalog": "images/morelly/morelly-p26-catalogo.webp",
+    "clean": "images/morelly/morelly-p26-limpia.webp",
+    "clean_status": "ok_ajustada",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   26
+  ],
+  "appearances": [
+   {
+    "page": 26,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 22",
+    "material": "Popelina spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     783,
+     620,
+     1205
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-025",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 025",
+  "name": "PAPAYA",
+  "names_read": [
+   "PAPAYA"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p27-limpia.webp",
+  "images": [
+   {
+    "page": 27,
+    "catalog": "images/morelly/morelly-p27-catalogo.webp",
+    "clean": "images/morelly/morelly-p27-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   27
+  ],
+  "appearances": [
+   {
+    "page": 27,
+    "slot": 90,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2200,
+     1990,
+     2806,
+     2490
+    ],
+    "manual_fix": [
+     "etiqueta_manual"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-426-jardin",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 426",
+  "name": "JARDIN",
+  "names_read": [
+   "JARDIN"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Satín spandex",
+  "materials_seen": [
+   "Satín spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p28-catalogo.webp",
+  "images": [
+   {
+    "page": 28,
+    "catalog": "images/morelly/morelly-p28-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   28
+  ],
+  "appearances": [
+   {
+    "page": 28,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Satín spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     607,
+     1048,
+     1047
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "reference_shared_by_different_products",
+    "detail": "La misma referencia aparece con otro nombre en otra página; se registran como productos distintos"
+   },
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-351",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 351",
+  "name": "KIARA",
+  "names_read": [
+   "KIARA"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, algodón",
+  "materials_seen": [
+   "Ojalillo, algodón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p29-limpia.webp",
+  "images": [
+   {
+    "page": 29,
+    "catalog": "images/morelly/morelly-p29-catalogo.webp",
+    "clean": "images/morelly/morelly-p29-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   29
+  ],
+  "appearances": [
+   {
+    "page": 29,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 22",
+    "material": "Ojalillo, algodón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     525,
+     502,
+     946
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-406",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 406",
+  "name": "SIRENA",
+  "names_read": [
+   "SIRENA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Blonda, tejido de punto",
+  "materials_seen": [
+   "Blonda, tejido de punto"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p30-limpia.webp",
+  "images": [
+   {
+    "page": 30,
+    "catalog": "images/morelly/morelly-p30-catalogo.webp",
+    "clean": "images/morelly/morelly-p30-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   30
+  ],
+  "appearances": [
+   {
+    "page": 30,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Blonda, tejido de punto",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     650,
+     534,
+     1072
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-433",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 433",
+  "name": "AMANDA",
+  "names_read": [
+   "AMANDA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "RIB, spandex",
+  "materials_seen": [
+   "RIB, spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p31-catalogo.webp",
+  "images": [
+   {
+    "page": 31,
+    "catalog": "images/morelly/morelly-p31-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 043 CIDRON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   31
+  ],
+  "appearances": [
+   {
+    "page": 31,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "RIB, spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1855,
+     424,
+     2769,
+     880
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-043",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 043",
+  "name": "CIDRON",
+  "names_read": [
+   "CIDRON"
+  ],
+  "price": 99000,
+  "prices_seen": [
+   99000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p31-catalogo.webp",
+  "images": [
+   {
+    "page": 31,
+    "catalog": "images/morelly/morelly-p31-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BD 433 AMANDA"
+    ]
+   },
+   {
+    "page": 39,
+    "catalog": "images/morelly/morelly-p39-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "CMS 105 LUZ"
+    ]
+   },
+   {
+    "page": 58,
+    "catalog": "images/morelly/morelly-p58-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 383 DIAMANTE"
+    ]
+   }
+  ],
+  "catalogPages": [
+   31,
+   39,
+   58
+  ],
+  "appearances": [
+   {
+    "page": 31,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2502,
+     1045,
+     2938
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 39,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": null,
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   },
+   {
+    "page": 58,
+    "slot": 1,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     2853,
+     2768,
+     3285
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+   },
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-331",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 331",
+  "name": "PENDULO",
+  "names_read": [
+   "PENDULO"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Nylon, lentejuelas",
+  "materials_seen": [
+   "Nylon, lentejuelas"
+  ],
+  "sizes_text": "10 a 20",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p32-catalogo.webp",
+  "images": [
+   {
+    "page": 32,
+    "catalog": "images/morelly/morelly-p32-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   32
+  ],
+  "appearances": [
+   {
+    "page": 32,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 20",
+    "material": "Nylon, lentejuelas",
+    "colors_text": "varios",
+    "label_box": [
+     1877,
+     523,
+     2766,
+     945
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-442",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 442",
+  "name": "SERENA",
+  "names_read": [
+   "SERENA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Crepe",
+  "materials_seen": [
+   "Crepe"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p33-limpia.webp",
+  "images": [
+   {
+    "page": 33,
+    "catalog": "images/morelly/morelly-p33-catalogo.webp",
+    "clean": "images/morelly/morelly-p33-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   33
+  ],
+  "appearances": [
+   {
+    "page": 33,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Crepe",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     653,
+     551,
+     1075
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-437",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 437",
+  "name": "POP",
+  "names_read": [
+   "POP"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Tejido de punto, nylon",
+  "materials_seen": [
+   "Tejido de punto, nylon"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p34-catalogo.webp",
+  "images": [
+   {
+    "page": 34,
+    "catalog": "images/morelly/morelly-p34-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 034 CANELON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   34
+  ],
+  "appearances": [
+   {
+    "page": 34,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Tejido de punto, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     305,
+     1039,
+     860
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-317",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 317",
+  "name": "TRUENO",
+  "names_read": [
+   "TRUENO"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p35-limpia.webp",
+  "images": [
+   {
+    "page": 35,
+    "catalog": "images/morelly/morelly-p35-catalogo.webp",
+    "clean": "images/morelly/morelly-p35-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   35
+  ],
+  "appearances": [
+   {
+    "page": 35,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2247,
+     604,
+     2766,
+     1026
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-276",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 276",
+  "name": "CONDADO",
+  "names_read": [
+   "CONDADO"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, algodón",
+  "materials_seen": [
+   "Ojalillo, algodón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p36-catalogo.webp",
+  "images": [
+   {
+    "page": 36,
+    "catalog": "images/morelly/morelly-p36-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 90000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   36
+  ],
+  "appearances": [
+   {
+    "page": 36,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Ojalillo, algodón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     766,
+     1051,
+     1203
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-429",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 429",
+  "name": "SAMARIA",
+  "names_read": [
+   "SAMARIA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Bengalina",
+  "materials_seen": [
+   "Bengalina"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p37-catalogo.webp",
+  "images": [
+   {
+    "page": 37,
+    "catalog": "images/morelly/morelly-p37-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   37
+  ],
+  "appearances": [
+   {
+    "page": 37,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 24",
+    "material": "Bengalina",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     561,
+     610,
+     982
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-438",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 438",
+  "name": "ARLET",
+  "names_read": [
+   "ARLET"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p38-limpia.webp",
+  "images": [
+   {
+    "page": 38,
+    "catalog": "images/morelly/morelly-p38-catalogo.webp",
+    "clean": "images/morelly/morelly-p38-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 049 FRANCIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   38
+  ],
+  "appearances": [
+   {
+    "page": 38,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 24",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     340,
+     502,
+     762
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-cms-105",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "CMS 105",
+  "name": "LUZ",
+  "names_read": [
+   "LUZ"
+  ],
+  "price": 50000,
+  "prices_seen": [
+   50000
+  ],
+  "currency": "COP",
+  "material": "Algodón, spandex, estampado",
+  "materials_seen": [
+   "Algodón, spandex, estampado"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p39-catalogo.webp",
+  "images": [
+   {
+    "page": 39,
+    "catalog": "images/morelly/morelly-p39-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 50000,
+    "look_with": [
+     "PL 043 CIDRON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   39
+  ],
+  "appearances": [
+   {
+    "page": 39,
+    "slot": 1,
+    "price": 50000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "Algodón, spandex, estampado",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     481,
+     926,
+     901
+    ],
+    "manual_fix": [
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-ch-508",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "CH 508",
+  "name": "ANIS",
+  "names_read": [
+   "ANIS"
+  ],
+  "price": 110000,
+  "prices_seen": [
+   110000
+  ],
+  "currency": "COP",
+  "material": "Noches de viena",
+  "materials_seen": [
+   "Noches de viena"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p40-catalogo.webp",
+  "images": [
+   {
+    "page": 40,
+    "catalog": "images/morelly/morelly-p40-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 110000,
+    "look_with": [
+     "BD 306 RED"
+    ]
+   }
+  ],
+  "catalogPages": [
+   40
+  ],
+  "appearances": [
+   {
+    "page": 40,
+    "slot": 1,
+    "price": 110000,
+    "sizes_text": "10 a 24",
+    "material": "Noches de viena",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     355,
+     463,
+     777
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-224",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 224",
+  "name": "GABY",
+  "names_read": [
+   "GABY"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   75000,
+   80000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p41-limpia.webp",
+  "images": [
+   {
+    "page": 41,
+    "catalog": "images/morelly/morelly-p41-catalogo.webp",
+    "clean": "images/morelly/morelly-p41-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   },
+   {
+    "page": 75,
+    "catalog": "images/morelly/morelly-p75-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 75000,
+    "look_with": []
+   },
+   {
+    "page": 76,
+    "catalog": "images/morelly/morelly-p76-catalogo.webp",
+    "clean": "images/morelly/morelly-p76-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   41,
+   75,
+   76
+  ],
+  "appearances": [
+   {
+    "page": 41,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     738,
+     472,
+     1159
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 75,
+    "slot": 1,
+    "price": 75000,
+    "sizes_text": "10 a 24",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     340,
+     2769,
+     784
+    ],
+    "manual_fix": []
+   },
+   {
+    "page": 76,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     2348,
+     440,
+     2769,
+     861
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+   },
+   {
+    "type": "price_resolved_by_business",
+    "detail": {
+     "precio": 80000,
+     "valores_vistos": [
+      75000,
+      80000
+     ],
+     "fecha": "2026-11-29",
+     "nota": "Precio confirmado por el negocio el 2026-11-29 entre los valores impresos en el catálogo. Las demás apariciones conservan su página y su fotografía."
+    }
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "precio_validado_por_el_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-361",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 361",
+  "name": "CONCHITA",
+  "names_read": [
+   "CONCHITA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, algodón",
+  "materials_seen": [
+   "Ojalillo, algodón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p42-catalogo.webp",
+  "images": [
+   {
+    "page": 42,
+    "catalog": "images/morelly/morelly-p42-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 047 MASAI"
+    ]
+   }
+  ],
+  "catalogPages": [
+   42
+  ],
+  "appearances": [
+   {
+    "page": 42,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Ojalillo, algodón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     570,
+     1051,
+     1073
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-047",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 047",
+  "name": "MASAI",
+  "names_read": [
+   "MASAI"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Noches de viena",
+  "materials_seen": [
+   "Noches de viena"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p42-catalogo.webp",
+  "images": [
+   {
+    "page": 42,
+    "catalog": "images/morelly/morelly-p42-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 361 CONCHITA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   42
+  ],
+  "appearances": [
+   {
+    "page": 42,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Noches de viena",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     3043,
+     2767,
+     3232
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-419",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 419",
+  "name": "LUCERO",
+  "names_read": [
+   "LUCERO"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, rayón",
+  "materials_seen": [
+   "Ojalillo, rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p43-limpia.webp",
+  "images": [
+   {
+    "page": 43,
+    "catalog": "images/morelly/morelly-p43-catalogo.webp",
+    "clean": "images/morelly/morelly-p43-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "PL 052 KAVALA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   43
+  ],
+  "appearances": [
+   {
+    "page": 43,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Ojalillo, rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     302,
+     561,
+     723
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-052",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 052",
+  "name": "KAVALA",
+  "names_read": [
+   "KAVALA"
+  ],
+  "price": 99000,
+  "prices_seen": [
+   99000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p43-limpia.webp",
+  "images": [
+   {
+    "page": 43,
+    "catalog": "images/morelly/morelly-p43-catalogo.webp",
+    "clean": "images/morelly/morelly-p43-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 419 LUCERO"
+    ]
+   }
+  ],
+  "catalogPages": [
+   43
+  ],
+  "appearances": [
+   {
+    "page": 43,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     2852,
+     2767,
+     2978
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-400",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 400",
+  "name": "JARA",
+  "names_read": [
+   "JARA"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Ojalillo, popelina",
+  "materials_seen": [
+   "Ojalillo, popelina"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p44-limpia.webp",
+  "images": [
+   {
+    "page": 44,
+    "catalog": "images/morelly/morelly-p44-catalogo.webp",
+    "clean": "images/morelly/morelly-p44-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   44
+  ],
+  "appearances": [
+   {
+    "page": 44,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 22",
+    "material": "Ojalillo, popelina",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     780,
+     450,
+     1202
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-434",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 434",
+  "name": "CAIRO",
+  "names_read": [
+   "CAIRO"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Algodón spandex, mallatex bordada",
+  "materials_seen": [
+   "Algodón spandex, mallatex bordada"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "único",
+  "colors": [],
+  "image": "images/morelly/morelly-p45-catalogo.webp",
+  "images": [
+   {
+    "page": 45,
+    "catalog": "images/morelly/morelly-p45-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   45
+  ],
+  "appearances": [
+   {
+    "page": 45,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "Algodón spandex, mallatex bordada",
+    "colors_text": "único",
+    "label_box": [
+     1346,
+     352,
+     2768,
+     792
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-443",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 443",
+  "name": "MIA",
+  "names_read": [
+   "MIA"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Rayón, nylon",
+  "materials_seen": [
+   "Rayón, nylon"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p46-limpia.webp",
+  "images": [
+   {
+    "page": 46,
+    "catalog": "images/morelly/morelly-p46-catalogo.webp",
+    "clean": "images/morelly/morelly-p46-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   46
+  ],
+  "appearances": [
+   {
+    "page": 46,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2185,
+     448,
+     2606
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-441",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 441",
+  "name": "FLORES",
+  "names_read": [
+   "FLORES"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p47-limpia.webp",
+  "images": [
+   {
+    "page": 47,
+    "catalog": "images/morelly/morelly-p47-catalogo.webp",
+    "clean": "images/morelly/morelly-p47-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   47
+  ],
+  "appearances": [
+   {
+    "page": 47,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2283,
+     571,
+     2767,
+     993
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-440",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 440",
+  "name": "TORRES",
+  "names_read": [
+   "TORRES"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Algodón spandex",
+  "materials_seen": [
+   "Algodón spandex"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20, y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p48-catalogo.webp",
+  "images": [
+   {
+    "page": 48,
+    "catalog": "images/morelly/morelly-p48-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 65000,
+    "look_with": [
+     "PL 044 BETANIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   48
+  ],
+  "appearances": [
+   {
+    "page": 48,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10/12, 14/16, 18/20, y 22/24",
+    "material": "Algodón spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1317,
+     245,
+     2767,
+     667
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-044",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 044",
+  "name": "BETANIA",
+  "names_read": [
+   "BETANIA"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Lino",
+  "materials_seen": [
+   "Lino"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p48-catalogo.webp",
+  "images": [
+   {
+    "page": 48,
+    "catalog": "images/morelly/morelly-p48-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 440 TORRES"
+    ]
+   },
+   {
+    "page": 71,
+    "catalog": "images/morelly/morelly-p71-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 332 COOKIE"
+    ]
+   }
+  ],
+  "catalogPages": [
+   48,
+   71
+  ],
+  "appearances": [
+   {
+    "page": 48,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Lino",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     3043,
+     1047,
+     3290
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   },
+   {
+    "page": 71,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Lino",
+    "colors_text": "varios",
+    "label_box": [
+     2229,
+     2467,
+     2769,
+     2888
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+   },
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-339",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 339",
+  "name": "MIAMI",
+  "names_read": [
+   "MIAMI"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p49-limpia.webp",
+  "images": [
+   {
+    "page": 49,
+    "catalog": "images/morelly/morelly-p49-catalogo.webp",
+    "clean": "images/morelly/morelly-p49-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": [
+     "PL 027 PARIS"
+    ]
+   }
+  ],
+  "catalogPages": [
+   49
+  ],
+  "appearances": [
+   {
+    "page": 49,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     340,
+     510,
+     761
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-301",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 301",
+  "name": "MANGOSTINO",
+  "names_read": [
+   "MANGOSTINO"
+  ],
+  "price": 50000,
+  "prices_seen": [
+   50000
+  ],
+  "currency": "COP",
+  "material": "RIB spandex",
+  "materials_seen": [
+   "RIB spandex"
+  ],
+  "sizes_text": "14 a 24",
+  "sizes_inferred": [
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p50-catalogo.webp",
+  "images": [
+   {
+    "page": 50,
+    "catalog": "images/morelly/morelly-p50-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 50000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   50
+  ],
+  "appearances": [
+   {
+    "page": 50,
+    "slot": 1,
+    "price": 50000,
+    "sizes_text": "14 a 24",
+    "material": "RIB spandex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     918,
+     1047,
+     1435
+    ],
+    "manual_fix": [
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-280",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 280",
+  "name": "CARETA",
+  "names_read": [
+   "CARETA"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p51-limpia.webp",
+  "images": [
+   {
+    "page": 51,
+    "catalog": "images/morelly/morelly-p51-catalogo.webp",
+    "clean": "images/morelly/morelly-p51-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 65000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   51
+  ],
+  "appearances": [
+   {
+    "page": 51,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 22",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     490,
+     564,
+     912
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-347",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 347",
+  "name": "SURY",
+  "names_read": [
+   "SURY"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "RIB spandex, poliester",
+  "materials_seen": [
+   "RIB spandex, poliester"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p52-limpia.webp",
+  "images": [
+   {
+    "page": 52,
+    "catalog": "images/morelly/morelly-p52-catalogo.webp",
+    "clean": "images/morelly/morelly-p52-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 65000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   52
+  ],
+  "appearances": [
+   {
+    "page": 52,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 22",
+    "material": "RIB spandex, poliester",
+    "colors_text": "varios",
+    "label_box": [
+     2361,
+     537,
+     2769,
+     959
+    ],
+    "manual_fix": [
+     "material"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-023",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 023",
+  "name": "POMELO",
+  "names_read": [
+   "POMELO"
+  ],
+  "price": 99000,
+  "prices_seen": [
+   99000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p53-limpia.webp",
+  "images": [
+   {
+    "page": 53,
+    "catalog": "images/morelly/morelly-p53-catalogo.webp",
+    "clean": "images/morelly/morelly-p53-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 423 ROY"
+    ]
+   },
+   {
+    "page": 57,
+    "catalog": "images/morelly/morelly-p57-catalogo.webp",
+    "clean": "images/morelly/morelly-p57-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "CH 502 STUDIO"
+    ]
+   }
+  ],
+  "catalogPages": [
+   53,
+   57
+  ],
+  "appearances": [
+   {
+    "page": 53,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     3006,
+     1051,
+     3253
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   },
+   {
+    "page": 57,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2857,
+     1049,
+     3294
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "repeated_reference",
+    "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+   }
+  ],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-403",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 403",
+  "name": "SALLE",
+  "names_read": [
+   "SALLE"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Chifón debore",
+  "materials_seen": [
+   "Chifón debore"
+  ],
+  "sizes_text": "14 a 22",
+  "sizes_inferred": [
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p54-catalogo.webp",
+  "images": [
+   {
+    "page": 54,
+    "catalog": "images/morelly/morelly-p54-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 80000,
+    "look_with": [
+     "PL 049 FRANCIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   54
+  ],
+  "appearances": [
+   {
+    "page": 54,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "14 a 22",
+    "material": "Chifón debore",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     1025,
+     1047,
+     1353
+    ],
+    "manual_fix": [
+     "price"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-035",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 035",
+  "name": "ALELI",
+  "names_read": [
+   "ALELI"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "único",
+  "colors": [],
+  "image": "images/morelly/morelly-p55-limpia.webp",
+  "images": [
+   {
+    "page": 55,
+    "catalog": "images/morelly/morelly-p55-catalogo.webp",
+    "clean": "images/morelly/morelly-p55-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 65000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   55
+  ],
+  "appearances": [
+   {
+    "page": 55,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 22",
+    "material": "Seda fría",
+    "colors_text": "único",
+    "label_box": [
+     51,
+     560,
+     474,
+     982
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-405",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 405",
+  "name": "FURANO",
+  "names_read": [
+   "FURANO"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Lanilla",
+  "materials_seen": [
+   "Lanilla"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p56-catalogo.webp",
+  "images": [
+   {
+    "page": 56,
+    "catalog": "images/morelly/morelly-p56-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 70000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   56
+  ],
+  "appearances": [
+   {
+    "page": 56,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "Lanilla",
+    "colors_text": "varios",
+    "label_box": [
+     1476,
+     362,
+     2767,
+     806
+    ],
+    "manual_fix": [
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-ch-502",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "CH 502",
+  "name": "STUDIO",
+  "names_read": [
+   "STUDIO"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Noches de viena",
+  "materials_seen": [
+   "Noches de viena"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p57-limpia.webp",
+  "images": [
+   {
+    "page": 57,
+    "catalog": "images/morelly/morelly-p57-catalogo.webp",
+    "clean": "images/morelly/morelly-p57-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "PL 023 POMELO"
+    ]
+   }
+  ],
+  "catalogPages": [
+   57
+  ],
+  "appearances": [
+   {
+    "page": 57,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Noches de viena",
+    "colors_text": "varios",
+    "label_box": [
+     2252,
+     383,
+     2767,
+     805
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-383",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 383",
+  "name": "DIAMANTE",
+  "names_read": [
+   "DIAMANTE"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Popelina, tencel",
+  "materials_seen": [
+   "Popelina, tencel"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p58-catalogo.webp",
+  "images": [
+   {
+    "page": 58,
+    "catalog": "images/morelly/morelly-p58-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 043 CIDRON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   58
+  ],
+  "appearances": [
+   {
+    "page": 58,
+    "slot": 90,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Popelina, tencel",
+    "colors_text": "varios",
+    "label_box": [
+     40,
+     960,
+     900,
+     1420
+    ],
+    "manual_fix": [
+     "etiqueta_manual"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-401",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 401",
+  "name": "MILA",
+  "names_read": [
+   "MILA"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Seda fría",
+  "materials_seen": [
+   "Seda fría"
+  ],
+  "sizes_text": "10/14 y 16/20",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p59-limpia.webp",
+  "images": [
+   {
+    "page": 59,
+    "catalog": "images/morelly/morelly-p59-catalogo.webp",
+    "clean": "images/morelly/morelly-p59-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   59
+  ],
+  "appearances": [
+   {
+    "page": 59,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10/14 y 16/20",
+    "material": "Seda fría",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     549,
+     574,
+     971
+    ],
+    "manual_fix": [
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-407",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 407",
+  "name": "LOTO",
+  "names_read": [
+   "LOTO"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Rayón, ojalillo",
+  "materials_seen": [
+   "Rayón, ojalillo"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p60-limpia.webp",
+  "images": [
+   {
+    "page": 60,
+    "catalog": "images/morelly/morelly-p60-catalogo.webp",
+    "clean": "images/morelly/morelly-p60-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": [
+     "PL 049 FRANCIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   60
+  ],
+  "appearances": [
+   {
+    "page": 60,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, ojalillo",
+    "colors_text": "varios",
+    "label_box": [
+     2350,
+     371,
+     2767,
+     793
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-391",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 391",
+  "name": "PAPAYITA",
+  "names_read": [
+   "PAPAYITA"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "14 a 24",
+  "sizes_inferred": [
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p61-catalogo.webp",
+  "images": [
+   {
+    "page": 61,
+    "catalog": "images/morelly/morelly-p61-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 80000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   61
+  ],
+  "appearances": [
+   {
+    "page": 61,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "14 a 24",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2178,
+     481,
+     2769,
+     902
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-446",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 446",
+  "name": "CAUDAL",
+  "names_read": [
+   "CAUDAL"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Satín",
+  "materials_seen": [
+   "Satín"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p63-limpia.webp",
+  "images": [
+   {
+    "page": 63,
+    "catalog": "images/morelly/morelly-p63-catalogo.webp",
+    "clean": "images/morelly/morelly-p63-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   63
+  ],
+  "appearances": [
+   {
+    "page": 63,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "Satín",
+    "colors_text": "varios",
+    "label_box": [
+     2245,
+     660,
+     2768,
+     1081
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-353",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 353",
+  "name": "RENATA",
+  "names_read": [
+   "RENATA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón, nylon spandex",
+  "materials_seen": [
+   "Rayón, nylon spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p64-catalogo.webp",
+  "images": [
+   {
+    "page": 64,
+    "catalog": "images/morelly/morelly-p64-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "FL 189 NOAT"
+    ]
+   }
+  ],
+  "catalogPages": [
+   64
+  ],
+  "appearances": [
+   {
+    "page": 64,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón, nylon spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1878,
+     819,
+     2769,
+     1241
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-fl-189",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "FL 189",
+  "name": "NOAT",
+  "names_read": [
+   "NOAT"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Blonda, forro ojalillo de punto",
+  "materials_seen": [
+   "Blonda, forro ojalillo de punto"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p64-catalogo.webp",
+  "images": [
+   {
+    "page": 64,
+    "catalog": "images/morelly/morelly-p64-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "BD 353 RENATA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   64
+  ],
+  "appearances": [
+   {
+    "page": 64,
+    "slot": 2,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Blonda, forro ojalillo de punto",
+    "colors_text": "varios",
+    "label_box": [
+     52,
+     2887,
+     1048,
+     3218
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "name",
+     "number",
+     "prefix",
+     "price",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-404",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 404",
+  "name": "DANITA",
+  "names_read": [
+   "DANITA"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Rayón, nylon",
+  "materials_seen": [
+   "Rayón, nylon"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p66-catalogo.webp",
+  "images": [
+   {
+    "page": 66,
+    "catalog": "images/morelly/morelly-p66-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 65000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   66
+  ],
+  "appearances": [
+   {
+    "page": 66,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón, nylon",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     1012,
+     2769,
+     1434
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-447",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 447",
+  "name": "LIA",
+  "names_read": [
+   "LIA"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p67-limpia.webp",
+  "images": [
+   {
+    "page": 67,
+    "catalog": "images/morelly/morelly-p67-catalogo.webp",
+    "clean": "images/morelly/morelly-p67-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "PL 042 CAROLA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   67
+  ],
+  "appearances": [
+   {
+    "page": 67,
+    "slot": 1,
+    "price": 70000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2369,
+     937,
+     2769,
+     1358
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-042",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 042",
+  "name": "CAROLA",
+  "names_read": [
+   "CAROLA"
+  ],
+  "price": 99000,
+  "prices_seen": [
+   99000
+  ],
+  "currency": "COP",
+  "material": "Cuerina",
+  "materials_seen": [
+   "Cuerina"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p67-limpia.webp",
+  "images": [
+   {
+    "page": 67,
+    "catalog": "images/morelly/morelly-p67-catalogo.webp",
+    "clean": "images/morelly/morelly-p67-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 99000,
+    "look_with": [
+     "BL 447 LIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   67
+  ],
+  "appearances": [
+   {
+    "page": 67,
+    "slot": 2,
+    "price": 99000,
+    "sizes_text": "10 a 24",
+    "material": "Cuerina",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2712,
+     1051,
+     3145
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-421",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 421",
+  "name": "MERIDA",
+  "names_read": [
+   "MERIDA"
+  ],
+  "price": 85000,
+  "prices_seen": [
+   85000
+  ],
+  "currency": "COP",
+  "material": "Rayón, ojalillo",
+  "materials_seen": [
+   "Rayón, ojalillo"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p68-limpia.webp",
+  "images": [
+   {
+    "page": 68,
+    "catalog": "images/morelly/morelly-p68-catalogo.webp",
+    "clean": "images/morelly/morelly-p68-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 85000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   68
+  ],
+  "appearances": [
+   {
+    "page": 68,
+    "slot": 1,
+    "price": 85000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón, ojalillo",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     587,
+     565,
+     1009
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bd-355",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BD 355",
+  "name": "SCARLET",
+  "names_read": [
+   "SCARLET"
+  ],
+  "price": 80000,
+  "prices_seen": [
+   80000
+  ],
+  "currency": "COP",
+  "material": "Nylon, spandex",
+  "materials_seen": [
+   "Nylon, spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p69-limpia.webp",
+  "images": [
+   {
+    "page": 69,
+    "catalog": "images/morelly/morelly-p69-catalogo.webp",
+    "clean": "images/morelly/morelly-p69-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 80000,
+    "look_with": [
+     "FL 188 IRIS"
+    ]
+   }
+  ],
+  "catalogPages": [
+   69
+  ],
+  "appearances": [
+   {
+    "page": 69,
+    "slot": 1,
+    "price": 80000,
+    "sizes_text": "10 a 22",
+    "material": "Nylon, spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1951,
+     1342,
+     2768,
+     1897
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-fl-188",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "FL 188",
+  "name": "IRIS",
+  "names_read": [
+   "IRIS"
+  ],
+  "price": 70000,
+  "prices_seen": [
+   70000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma, poliester",
+  "materials_seen": [
+   "Pontiroma, poliester"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p69-limpia.webp",
+  "images": [
+   {
+    "page": 69,
+    "catalog": "images/morelly/morelly-p69-catalogo.webp",
+    "clean": "images/morelly/morelly-p69-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 70000,
+    "look_with": [
+     "BD 355 SCARLET"
+    ]
+   }
+  ],
+  "catalogPages": [
+   69
+  ],
+  "appearances": [
+   {
+    "page": 69,
+    "slot": 2,
+    "price": 70000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "Pontiroma, poliester",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2287,
+     926,
+     2709
+    ],
+    "manual_fix": [
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-vs-503",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "VS 503",
+  "name": "PASION",
+  "names_read": [
+   "PASION"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "Mallatex",
+  "materials_seen": [
+   "Mallatex"
+  ],
+  "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+  "sizes_inferred": [],
+  "colors_text": "único",
+  "colors": [],
+  "image": "images/morelly/morelly-p70-catalogo.webp",
+  "images": [
+   {
+    "page": 70,
+    "catalog": "images/morelly/morelly-p70-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 60000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   70
+  ],
+  "appearances": [
+   {
+    "page": 70,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10/12, 14/16, 18/20 y 22/24",
+    "material": "Mallatex",
+    "colors_text": "único",
+    "label_box": [
+     1332,
+     658,
+     2770,
+     1118
+    ],
+    "manual_fix": [
+     "colors",
+     "material",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-332",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 332",
+  "name": "COOKIE",
+  "names_read": [
+   "COOKIE"
+  ],
+  "price": 60000,
+  "prices_seen": [
+   60000
+  ],
+  "currency": "COP",
+  "material": "RIB, mallatex",
+  "materials_seen": [
+   "RIB, mallatex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p71-catalogo.webp",
+  "images": [
+   {
+    "page": 71,
+    "catalog": "images/morelly/morelly-p71-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 60000,
+    "look_with": [
+     "PL 044 BETANIA"
+    ]
+   }
+  ],
+  "catalogPages": [
+   71
+  ],
+  "appearances": [
+   {
+    "page": 71,
+    "slot": 1,
+    "price": 60000,
+    "sizes_text": "10 a 22",
+    "material": "RIB, mallatex",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     986,
+     1009,
+     1663
+    ],
+    "manual_fix": [
+     "material",
+     "name",
+     "sizes"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-026",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 026",
+  "name": "TOP",
+  "names_read": [
+   "TOP"
+  ],
+  "price": 20000,
+  "prices_seen": [
+   20000
+  ],
+  "currency": "COP",
+  "material": "Tejido de punto spandex",
+  "materials_seen": [
+   "Tejido de punto spandex"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p72-catalogo.webp",
+  "images": [
+   {
+    "page": 72,
+    "catalog": "images/morelly/morelly-p72-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 20000,
+    "look_with": [
+     "SH 101 JUSTIN"
+    ]
+   }
+  ],
+  "catalogPages": [
+   72
+  ],
+  "appearances": [
+   {
+    "page": 72,
+    "slot": 1,
+    "price": 20000,
+    "sizes_text": "10 a 24",
+    "material": "Tejido de punto spandex",
+    "colors_text": "varios",
+    "label_box": [
+     1853,
+     595,
+     2767,
+     1041
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "atypical_price_verify",
+    "detail": "Precio muy por debajo del resto de la colección; confirmar contra el catálogo impreso"
+   },
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-sh-101",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "SH 101",
+  "name": "JUSTIN",
+  "names_read": [
+   "JUSTIN"
+  ],
+  "price": 50000,
+  "prices_seen": [
+   50000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p72-catalogo.webp",
+  "images": [
+   {
+    "page": 72,
+    "catalog": "images/morelly/morelly-p72-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 50000,
+    "look_with": [
+     "BL 026 TOP"
+    ]
+   }
+  ],
+  "catalogPages": [
+   72
+  ],
+  "appearances": [
+   {
+    "page": 72,
+    "slot": 2,
+    "price": 50000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2515,
+     1040,
+     3192
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-338",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 338",
+  "name": "JULIETH",
+  "names_read": [
+   "JULIETH"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Rayón, spandex",
+  "materials_seen": [
+   "Rayón, spandex"
+  ],
+  "sizes_text": "10 a 22",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p73-limpia.webp",
+  "images": [
+   {
+    "page": 73,
+    "catalog": "images/morelly/morelly-p73-catalogo.webp",
+    "clean": "images/morelly/morelly-p73-limpia.webp",
+    "clean_status": "ok",
+    "price_in_this_photo": 90000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   73
+  ],
+  "appearances": [
+   {
+    "page": 73,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 22",
+    "material": "Rayón, spandex",
+    "colors_text": "varios",
+    "label_box": [
+     2257,
+     514,
+     2766,
+     936
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [],
+  "image_has_catalog_label": false,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-cj-201",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "CJ 201",
+  "name": "BRUMA",
+  "names_read": [
+   "BRUMA"
+  ],
+  "price": 120000,
+  "prices_seen": [
+   120000
+  ],
+  "currency": "COP",
+  "material": "Rayón",
+  "materials_seen": [
+   "Rayón"
+  ],
+  "sizes_text": "14 a 22",
+  "sizes_inferred": [
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p74-catalogo.webp",
+  "images": [
+   {
+    "page": 74,
+    "catalog": "images/morelly/morelly-p74-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 120000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   74
+  ],
+  "appearances": [
+   {
+    "page": 74,
+    "slot": 1,
+    "price": 120000,
+    "sizes_text": "14 a 22",
+    "material": "Rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2280,
+     932,
+     2769,
+     1352
+    ],
+    "manual_fix": [
+     "prefix"
+    ]
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-cj-203",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "CJ 203",
+  "name": "BAHAMAS",
+  "names_read": [
+   "BAHAMAS"
+  ],
+  "price": 150000,
+  "prices_seen": [
+   150000
+  ],
+  "currency": "COP",
+  "material": "Lino, rayón",
+  "materials_seen": [
+   "Lino, rayón"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p77-catalogo.webp",
+  "images": [
+   {
+    "page": 77,
+    "catalog": "images/morelly/morelly-p77-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 150000,
+    "look_with": [
+     "BD 306 RED"
+    ]
+   }
+  ],
+  "catalogPages": [
+   77
+  ],
+  "appearances": [
+   {
+    "page": 77,
+    "slot": 2,
+    "price": 150000,
+    "sizes_text": "10 a 24",
+    "material": "Lino, rayón",
+    "colors_text": "varios",
+    "label_box": [
+     2182,
+     2473,
+     2767,
+     2894
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-420",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 420",
+  "name": "GALILEO",
+  "names_read": [
+   "GALILEO"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Rayón, ojalillo",
+  "materials_seen": [
+   "Rayón, ojalillo"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p78-catalogo.webp",
+  "images": [
+   {
+    "page": 78,
+    "catalog": "images/morelly/morelly-p78-catalogo.webp",
+    "clean": null,
+    "clean_status": "sin_rostro_detectado",
+    "price_in_this_photo": 90000,
+    "look_with": []
+   }
+  ],
+  "catalogPages": [
+   78
+  ],
+  "appearances": [
+   {
+    "page": 78,
+    "slot": 1,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, ojalillo",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     906,
+     1047,
+     1348
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-bl-089",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "BL 089",
+  "name": "PLUTON",
+  "names_read": [
+   "PLUTON"
+  ],
+  "price": 65000,
+  "prices_seen": [
+   65000
+  ],
+  "currency": "COP",
+  "material": "Rayón, ojalillo",
+  "materials_seen": [
+   "Rayón, ojalillo"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p79-catalogo.webp",
+  "images": [
+   {
+    "page": 79,
+    "catalog": "images/morelly/morelly-p79-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 65000,
+    "look_with": [
+     "PL 064 LEIDER"
+    ]
+   }
+  ],
+  "catalogPages": [
+   79
+  ],
+  "appearances": [
+   {
+    "page": 79,
+    "slot": 1,
+    "price": 65000,
+    "sizes_text": "10 a 24",
+    "material": "Rayón, ojalillo",
+    "colors_text": "varios",
+    "label_box": [
+     1860,
+     849,
+     2768,
+     1489
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ },
+ {
+  "id": "morelly-pl-064",
+  "brand": "MORELLY",
+  "collection": "MORELLY",
+  "reference": "PL 064",
+  "name": "LEIDER",
+  "names_read": [
+   "LEIDER"
+  ],
+  "price": 90000,
+  "prices_seen": [
+   90000
+  ],
+  "currency": "COP",
+  "material": "Pontiroma",
+  "materials_seen": [
+   "Pontiroma"
+  ],
+  "sizes_text": "10 a 24",
+  "sizes_inferred": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "colors_text": "varios",
+  "colors": [],
+  "image": "images/morelly/morelly-p79-catalogo.webp",
+  "images": [
+   {
+    "page": 79,
+    "catalog": "images/morelly/morelly-p79-catalogo.webp",
+    "clean": null,
+    "clean_status": "no_hay_ventana_libre",
+    "price_in_this_photo": 90000,
+    "look_with": [
+     "BL 089 PLUTON"
+    ]
+   }
+  ],
+  "catalogPages": [
+   79
+  ],
+  "appearances": [
+   {
+    "page": 79,
+    "slot": 2,
+    "price": 90000,
+    "sizes_text": "10 a 24",
+    "material": "Pontiroma",
+    "colors_text": "varios",
+    "label_box": [
+     51,
+     2385,
+     529,
+     2807
+    ],
+    "manual_fix": []
+   }
+  ],
+  "active": false,
+  "verified": false,
+  "flags": [
+   {
+    "type": "photo_only_with_catalog_label",
+    "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+   }
+  ],
+  "image_has_catalog_label": true,
+  "review_status": "listo_para_validacion_del_negocio",
+  "blocking_flags": []
+ }
+]

@@ -1,0 +1,937 @@
+{
+  "version": 1,
+  "looks": [
+    {
+      "id": "makarena-p10",
+      "slug": "sahara-valentina-makarena",
+      "nombre": "SAHARA + VALENTINA",
+      "marca": "makarena",
+      "pagina": 10,
+      "foto": "/images/makarena/makarena-p10-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-008",
+        "makarena-sh-035"
+      ],
+      "activo": true,
+      "destacado": true,
+      "orden": 1
+    },
+    {
+      "id": "morelly-p08",
+      "slug": "red-baru-morelly",
+      "nombre": "RED + BARU",
+      "marca": "morelly",
+      "pagina": 8,
+      "foto": "/images/morelly/morelly-p08-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bd-306",
+        "morelly-pl-066"
+      ],
+      "activo": true,
+      "destacado": true,
+      "orden": 2
+    },
+    {
+      "id": "makarena-p13",
+      "slug": "doha-valentina-makarena",
+      "nombre": "DOHA + VALENTINA",
+      "marca": "makarena",
+      "pagina": 13,
+      "foto": "/images/makarena/makarena-p13-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-015",
+        "makarena-sh-035"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 3
+    },
+    {
+      "id": "morelly-p09",
+      "slug": "arabia-canelon-morelly",
+      "nombre": "ARABIA + CANELON",
+      "marca": "morelly",
+      "pagina": 9,
+      "foto": "/images/morelly/morelly-p09-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-435",
+        "morelly-pl-034"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 4
+    },
+    {
+      "id": "makarena-p15",
+      "slug": "vania-praga-makarena",
+      "nombre": "VANIA + PRAGA",
+      "marca": "makarena",
+      "pagina": 15,
+      "foto": "/images/makarena/makarena-p15-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-416",
+        "makarena-fl-302"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 5
+    },
+    {
+      "id": "morelly-p11",
+      "slug": "josefina-paris-morelly",
+      "nombre": "JOSEFINA + PARIS",
+      "marca": "morelly",
+      "pagina": 11,
+      "foto": "/images/morelly/morelly-p11-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-397",
+        "morelly-pl-027"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 6
+    },
+    {
+      "id": "makarena-p16",
+      "slug": "gero-valentina-makarena",
+      "nombre": "GERO + VALENTINA",
+      "marca": "makarena",
+      "pagina": 16,
+      "foto": "/images/makarena/makarena-p16-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-012",
+        "makarena-sh-035"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 7
+    },
+    {
+      "id": "morelly-p19",
+      "slug": "marcela-paris-morelly",
+      "nombre": "MARCELA + PARIS",
+      "marca": "morelly",
+      "pagina": 19,
+      "foto": "/images/morelly/morelly-p19-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-233",
+        "morelly-pl-027"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 8
+    },
+    {
+      "id": "makarena-p17",
+      "slug": "cartagena-valentina-makarena",
+      "nombre": "CARTAGENA + VALENTINA",
+      "marca": "makarena",
+      "pagina": 17,
+      "foto": "/images/makarena/makarena-p17-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-116",
+        "makarena-sh-035"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 9
+    },
+    {
+      "id": "morelly-p38",
+      "slug": "arlet-francia-morelly",
+      "nombre": "ARLET + FRANCIA",
+      "marca": "morelly",
+      "pagina": 38,
+      "foto": "/images/morelly/morelly-p38-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-438",
+        "morelly-pl-049"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 10
+    },
+    {
+      "id": "makarena-p22",
+      "slug": "paula-karina-makarena",
+      "nombre": "PAULA + KARINA",
+      "marca": "makarena",
+      "pagina": 22,
+      "foto": "/images/makarena/makarena-p22-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-003",
+        "makarena-pl-103"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 11
+    },
+    {
+      "id": "morelly-p43",
+      "slug": "lucero-kavala-morelly",
+      "nombre": "LUCERO + KAVALA",
+      "marca": "morelly",
+      "pagina": 43,
+      "foto": "/images/morelly/morelly-p43-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-419",
+        "morelly-pl-052"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 12
+    },
+    {
+      "id": "makarena-p27",
+      "slug": "gema-karina-makarena",
+      "nombre": "GEMA + KARINA",
+      "marca": "makarena",
+      "pagina": 27,
+      "foto": "/images/makarena/makarena-p27-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-115",
+        "makarena-pl-103"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 13
+    },
+    {
+      "id": "morelly-p49",
+      "slug": "miami-paris-morelly",
+      "nombre": "MIAMI + PARIS",
+      "marca": "morelly",
+      "pagina": 49,
+      "foto": "/images/morelly/morelly-p49-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-339",
+        "morelly-pl-027"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 14
+    },
+    {
+      "id": "makarena-p28",
+      "slug": "dubai-karina-makarena",
+      "nombre": "DUBAI + KARINA",
+      "marca": "makarena",
+      "pagina": 28,
+      "foto": "/images/makarena/makarena-p28-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-010",
+        "makarena-pl-103"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 15
+    },
+    {
+      "id": "morelly-p53",
+      "slug": "roy-pomelo-morelly",
+      "nombre": "ROY + POMELO",
+      "marca": "morelly",
+      "pagina": 53,
+      "foto": "/images/morelly/morelly-p53-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-423",
+        "morelly-pl-023"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 16
+    },
+    {
+      "id": "makarena-p29",
+      "slug": "dubai-violeta-makarena",
+      "nombre": "DUBAI + VIOLETA",
+      "marca": "makarena",
+      "pagina": 29,
+      "foto": "/images/makarena/makarena-p29-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-010",
+        "makarena-pl-115"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 17
+    },
+    {
+      "id": "morelly-p57",
+      "slug": "pomelo-studio-morelly",
+      "nombre": "POMELO + STUDIO",
+      "marca": "morelly",
+      "pagina": 57,
+      "foto": "/images/morelly/morelly-p57-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-pl-023",
+        "morelly-ch-502"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 18
+    },
+    {
+      "id": "makarena-p30",
+      "slug": "cartagena-cambridge-makarena",
+      "nombre": "CARTAGENA + CAMBRIDGE",
+      "marca": "makarena",
+      "pagina": 30,
+      "foto": "/images/makarena/makarena-p30-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-116",
+        "makarena-pl-120"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 19
+    },
+    {
+      "id": "morelly-p60",
+      "slug": "loto-francia-morelly",
+      "nombre": "LOTO + FRANCIA",
+      "marca": "morelly",
+      "pagina": 60,
+      "foto": "/images/morelly/morelly-p60-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-407",
+        "morelly-pl-049"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 20
+    },
+    {
+      "id": "makarena-p31",
+      "slug": "atletica-fiesta-universo-makarena",
+      "nombre": "ATLETICA + FIESTA + UNIVERSO",
+      "marca": "makarena",
+      "pagina": 31,
+      "foto": "/images/makarena/makarena-p31-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-101",
+        "makarena-sh-701",
+        "makarena-ch-301"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 21
+    },
+    {
+      "id": "morelly-p67",
+      "slug": "lia-carola-morelly",
+      "nombre": "LIA + CAROLA",
+      "marca": "morelly",
+      "pagina": 67,
+      "foto": "/images/morelly/morelly-p67-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bl-447",
+        "morelly-pl-042"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 22
+    },
+    {
+      "id": "makarena-p32",
+      "slug": "cali-canela-makarena",
+      "nombre": "CALI + CANELA",
+      "marca": "makarena",
+      "pagina": 32,
+      "foto": "/images/makarena/makarena-p32-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-117",
+        "makarena-pl-205"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 23
+    },
+    {
+      "id": "morelly-p69",
+      "slug": "scarlet-iris-morelly",
+      "nombre": "SCARLET + IRIS",
+      "marca": "morelly",
+      "pagina": 69,
+      "foto": "/images/morelly/morelly-p69-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "morelly-bd-355",
+        "morelly-fl-188"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 24
+    },
+    {
+      "id": "makarena-p34",
+      "slug": "paula-violeta-makarena",
+      "nombre": "PAULA + VIOLETA",
+      "marca": "makarena",
+      "pagina": 34,
+      "foto": "/images/makarena/makarena-p34-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-003",
+        "makarena-pl-115"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 25
+    },
+    {
+      "id": "makarena-p35",
+      "slug": "gema-karina-makarena-p35",
+      "nombre": "GEMA + KARINA",
+      "marca": "makarena",
+      "pagina": 35,
+      "foto": "/images/makarena/makarena-p35-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-115",
+        "makarena-pl-103"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 26
+    },
+    {
+      "id": "makarena-p37",
+      "slug": "nico-libano-makarena",
+      "nombre": "NICO + LIBANO",
+      "marca": "makarena",
+      "pagina": 37,
+      "foto": "/images/makarena/makarena-p37-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-pl-112",
+        "makarena-ch-402"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 27
+    },
+    {
+      "id": "makarena-p38",
+      "slug": "gero-milan-makarena",
+      "nombre": "GERO + MILAN",
+      "marca": "makarena",
+      "pagina": 38,
+      "foto": "/images/makarena/makarena-p38-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-012",
+        "makarena-pl-1001"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 28
+    },
+    {
+      "id": "makarena-p39",
+      "slug": "doha-carola-makarena",
+      "nombre": "DOHA + CAROLA",
+      "marca": "makarena",
+      "pagina": 39,
+      "foto": "/images/makarena/makarena-p39-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-015",
+        "makarena-pl-111"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 29
+    },
+    {
+      "id": "makarena-p40",
+      "slug": "carola-libano-makarena",
+      "nombre": "CAROLA + LIBANO",
+      "marca": "makarena",
+      "pagina": 40,
+      "foto": "/images/makarena/makarena-p40-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-pl-111",
+        "makarena-ch-402"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 30
+    },
+    {
+      "id": "makarena-p41",
+      "slug": "gema-carola-makarena",
+      "nombre": "GEMA + CAROLA",
+      "marca": "makarena",
+      "pagina": 41,
+      "foto": "/images/makarena/makarena-p41-limpia.webp",
+      "estadoFoto": "limpia",
+      "productos": [
+        "makarena-bl-115",
+        "makarena-pl-111"
+      ],
+      "activo": true,
+      "destacado": false,
+      "orden": 31
+    },
+    {
+      "id": "makarena-p12",
+      "slug": "grecia-praga-makarena",
+      "nombre": "GRECIA + PRAGA",
+      "marca": "makarena",
+      "pagina": 12,
+      "foto": "/images/makarena/makarena-p12-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "makarena-bl-005",
+        "makarena-fl-302"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 32
+    },
+    {
+      "id": "makarena-p14",
+      "slug": "vania-catar-makarena",
+      "nombre": "VANIA + CATAR",
+      "marca": "makarena",
+      "pagina": 14,
+      "foto": "/images/makarena/makarena-p14-limpia.webp",
+      "estadoFoto": "ajustada",
+      "productos": [
+        "makarena-bl-416",
+        "makarena-pl-114"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 33
+    },
+    {
+      "id": "makarena-p23",
+      "slug": "teresa-atletica-berlin-makarena",
+      "nombre": "TERESA + ATLETICA + BERLIN",
+      "marca": "makarena",
+      "pagina": 23,
+      "foto": "/images/makarena/makarena-p23-limpia.webp",
+      "estadoFoto": "ajustada",
+      "productos": [
+        "makarena-bl-108",
+        "makarena-bl-101",
+        "makarena-pl-130"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 34
+    },
+    {
+      "id": "makarena-p24",
+      "slug": "doha-berlin-makarena",
+      "nombre": "DOHA + BERLIN",
+      "marca": "makarena",
+      "pagina": 24,
+      "foto": "/images/makarena/makarena-p24-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "makarena-bl-015",
+        "makarena-pl-130"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 35
+    },
+    {
+      "id": "makarena-p25",
+      "slug": "atletica-noruega-berlin-makarena",
+      "nombre": "ATLETICA + NORUEGA + BERLIN",
+      "marca": "makarena",
+      "pagina": 25,
+      "foto": "/images/makarena/makarena-p25-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "makarena-bl-101",
+        "makarena-bl-114",
+        "makarena-pl-130"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 36
+    },
+    {
+      "id": "makarena-p26",
+      "slug": "gero-praga-makarena",
+      "nombre": "GERO + PRAGA",
+      "marca": "makarena",
+      "pagina": 26,
+      "foto": "/images/makarena/makarena-p26-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "makarena-bl-012",
+        "makarena-fl-302"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 37
+    },
+    {
+      "id": "makarena-p36",
+      "slug": "basica-violeta-fashion-makarena",
+      "nombre": "BASICA + VIOLETA + FASHION",
+      "marca": "makarena",
+      "pagina": 36,
+      "foto": "/images/makarena/makarena-p36-limpia.webp",
+      "estadoFoto": "ajustada",
+      "productos": [
+        "makarena-bl-122",
+        "makarena-pl-115",
+        "makarena-ch-604"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 38
+    },
+    {
+      "id": "morelly-p02",
+      "slug": "rosalia-baru-morelly",
+      "nombre": "ROSALIA + BARU",
+      "marca": "morelly",
+      "pagina": 2,
+      "foto": "/images/morelly/morelly-p02-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-422",
+        "morelly-pl-066"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 39
+    },
+    {
+      "id": "morelly-p03",
+      "slug": "picasso-baru-morelly",
+      "nombre": "PICASSO + BARU",
+      "marca": "morelly",
+      "pagina": 3,
+      "foto": "/images/morelly/morelly-p03-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-190",
+        "morelly-pl-066"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 40
+    },
+    {
+      "id": "morelly-p07",
+      "slug": "lucia-canelon-morelly",
+      "nombre": "LUCIA + CANELON",
+      "marca": "morelly",
+      "pagina": 7,
+      "foto": "/images/morelly/morelly-p07-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-436",
+        "morelly-pl-034"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 41
+    },
+    {
+      "id": "morelly-p10",
+      "slug": "antioquia-canelon-morelly",
+      "nombre": "ANTIOQUIA + CANELON",
+      "marca": "morelly",
+      "pagina": 10,
+      "foto": "/images/morelly/morelly-p10-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-140",
+        "morelly-pl-034"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 42
+    },
+    {
+      "id": "morelly-p14",
+      "slug": "yury-sila-morelly",
+      "nombre": "YURY + SILA",
+      "marca": "morelly",
+      "pagina": 14,
+      "foto": "/images/morelly/morelly-p14-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-428",
+        "morelly-pl-062"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 43
+    },
+    {
+      "id": "morelly-p17",
+      "slug": "roy-rosita-morelly",
+      "nombre": "ROY + ROSITA",
+      "marca": "morelly",
+      "pagina": 17,
+      "foto": "/images/morelly/morelly-p17-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-423",
+        "morelly-pl-061"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 44
+    },
+    {
+      "id": "morelly-p21",
+      "slug": "francia-elena-morelly",
+      "nombre": "FRANCIA + ELENA",
+      "marca": "morelly",
+      "pagina": 21,
+      "foto": "/images/morelly/morelly-p21-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-pl-049",
+        "morelly-bs-602"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 45
+    },
+    {
+      "id": "morelly-p31",
+      "slug": "amanda-cidron-morelly",
+      "nombre": "AMANDA + CIDRON",
+      "marca": "morelly",
+      "pagina": 31,
+      "foto": "/images/morelly/morelly-p31-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bd-433",
+        "morelly-pl-043"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 46
+    },
+    {
+      "id": "morelly-p34",
+      "slug": "pop-canelon-morelly",
+      "nombre": "POP + CANELON",
+      "marca": "morelly",
+      "pagina": 34,
+      "foto": "/images/morelly/morelly-p34-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bd-437",
+        "morelly-pl-034"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 47
+    },
+    {
+      "id": "morelly-p39",
+      "slug": "cidron-luz-morelly",
+      "nombre": "CIDRON + LUZ",
+      "marca": "morelly",
+      "pagina": 39,
+      "foto": "/images/morelly/morelly-p39-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-pl-043",
+        "morelly-cms-105"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 48
+    },
+    {
+      "id": "morelly-p40",
+      "slug": "red-anis-morelly",
+      "nombre": "RED + ANIS",
+      "marca": "morelly",
+      "pagina": 40,
+      "foto": "/images/morelly/morelly-p40-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bd-306",
+        "morelly-ch-508"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 49
+    },
+    {
+      "id": "morelly-p42",
+      "slug": "conchita-masai-morelly",
+      "nombre": "CONCHITA + MASAI",
+      "marca": "morelly",
+      "pagina": 42,
+      "foto": "/images/morelly/morelly-p42-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-361",
+        "morelly-pl-047"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 50
+    },
+    {
+      "id": "morelly-p48",
+      "slug": "torres-betania-morelly",
+      "nombre": "TORRES + BETANIA",
+      "marca": "morelly",
+      "pagina": 48,
+      "foto": "/images/morelly/morelly-p48-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-440",
+        "morelly-pl-044"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 51
+    },
+    {
+      "id": "morelly-p54",
+      "slug": "salle-francia-morelly",
+      "nombre": "SALLE + FRANCIA",
+      "marca": "morelly",
+      "pagina": 54,
+      "foto": "/images/morelly/morelly-p54-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-403",
+        "morelly-pl-049"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 52
+    },
+    {
+      "id": "morelly-p58",
+      "slug": "diamante-cidron-morelly",
+      "nombre": "DIAMANTE + CIDRON",
+      "marca": "morelly",
+      "pagina": 58,
+      "foto": "/images/morelly/morelly-p58-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-383",
+        "morelly-pl-043"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 53
+    },
+    {
+      "id": "morelly-p64",
+      "slug": "renata-noat-morelly",
+      "nombre": "RENATA + NOAT",
+      "marca": "morelly",
+      "pagina": 64,
+      "foto": "/images/morelly/morelly-p64-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bd-353",
+        "morelly-fl-189"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 54
+    },
+    {
+      "id": "morelly-p71",
+      "slug": "cookie-betania-morelly",
+      "nombre": "COOKIE + BETANIA",
+      "marca": "morelly",
+      "pagina": 71,
+      "foto": "/images/morelly/morelly-p71-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-332",
+        "morelly-pl-044"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 55
+    },
+    {
+      "id": "morelly-p72",
+      "slug": "top-justin-morelly",
+      "nombre": "TOP + JUSTIN",
+      "marca": "morelly",
+      "pagina": 72,
+      "foto": "/images/morelly/morelly-p72-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-026",
+        "morelly-sh-101"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 56
+    },
+    {
+      "id": "morelly-p77",
+      "slug": "red-bahamas-morelly",
+      "nombre": "RED + BAHAMAS",
+      "marca": "morelly",
+      "pagina": 77,
+      "foto": "/images/morelly/morelly-p77-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bd-306",
+        "morelly-cj-203"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 57
+    },
+    {
+      "id": "morelly-p79",
+      "slug": "pluton-leider-morelly",
+      "nombre": "PLUTON + LEIDER",
+      "marca": "morelly",
+      "pagina": 79,
+      "foto": "/images/morelly/morelly-p79-catalogo.webp",
+      "estadoFoto": "catalogo",
+      "productos": [
+        "morelly-bl-089",
+        "morelly-pl-064"
+      ],
+      "activo": false,
+      "destacado": false,
+      "orden": 58
+    }
+  ]
+}

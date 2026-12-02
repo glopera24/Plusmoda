@@ -1,0 +1,102 @@
+{
+  "makarena": {
+    "marca": "MAK@RENA",
+    "paginas_catalogo": 43,
+    "paginas_con_etiquetas": 42,
+    "etiquetas_leidas_por_ocr": 74,
+    "etiquetas_manuales_nuevas": 1,
+    "apariciones_totales": 75,
+    "referencias_unicas": 46,
+    "con_foto_catalogo": 46,
+    "con_foto_limpia": 42,
+    "solo_foto_con_etiqueta": 4,
+    "con_precio_confirmado_unico": 46,
+    "con_tallas_unicas": 44,
+    "con_material": 46,
+    "bloqueados": [
+      [
+        "makarena-fl-302",
+        [
+          "sizes_conflict"
+        ]
+      ],
+      [
+        "makarena-pl-115",
+        [
+          "sizes_conflict"
+        ]
+      ]
+    ],
+    "banderas": {
+      "repeated_reference": 16,
+      "photo_only_with_catalog_label": 4,
+      "sizes_conflict": 2
+    },
+    "estado_recortes": {
+      "ok": 31,
+      "no_hay_ventana_libre": 2,
+      "sin_rostro_detectado": 4,
+      "ok_ajustada": 5
+    },
+    "correcciones_manuales_celdas": 18
+  },
+  "morelly": {
+    "marca": "MORELLY",
+    "paginas_catalogo": 79,
+    "paginas_con_etiquetas": 78,
+    "etiquetas_leidas_por_ocr": 108,
+    "etiquetas_manuales_nuevas": 3,
+    "apariciones_totales": 110,
+    "referencias_unicas": 89,
+    "con_foto_catalogo": 89,
+    "con_foto_limpia": 43,
+    "solo_foto_con_etiqueta": 46,
+    "con_precio_confirmado_unico": 87,
+    "con_tallas_unicas": 89,
+    "con_material": 89,
+    "bloqueados": [
+      [
+        "morelly-bl-423",
+        [
+          "price_conflict"
+        ]
+      ],
+      [
+        "morelly-bl-224",
+        [
+          "price_conflict"
+        ]
+      ]
+    ],
+    "banderas": {
+      "photo_only_with_catalog_label": 46,
+      "repeated_reference": 12,
+      "reference_shared_by_different_products": 2,
+      "material_ocr_noise_removed": 1,
+      "price_conflict": 2,
+      "atypical_price_verify": 2,
+      "prefix_unusual": 1
+    },
+    "estado_recortes": {
+      "sin_rostro_detectado": 26,
+      "ok": 35,
+      "ok_ajustada": 2,
+      "no_hay_ventana_libre": 15
+    },
+    "correcciones_manuales_celdas": 28
+  },
+  "colisiones_entre_marcas": {
+    "misma_referencia": [
+      [
+        "CJ 201",
+        "PRIMAVERAL",
+        [
+          "BRUMA"
+        ]
+      ]
+    ],
+    "mismo_nombre": [
+      "CAROLA"
+    ]
+  }
+}

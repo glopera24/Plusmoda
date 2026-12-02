@@ -1,0 +1,4180 @@
+[
+  {
+    "id": "makarena-vs-046",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 046",
+    "name": "ESPAÑA",
+    "names_read": [
+      "ESPAÑA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p02-limpia.webp",
+    "images": [
+      {
+        "page": 2,
+        "catalog": "images/makarena/makarena-p02-catalogo.webp",
+        "clean": "images/makarena/makarena-p02-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      2
+    ],
+    "appearances": [
+      {
+        "page": 2,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1591,
+          1587,
+          2415,
+          2147
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-045",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 045",
+    "name": "TOKIO",
+    "names_read": [
+      "TOKIO"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p03-limpia.webp",
+    "images": [
+      {
+        "page": 3,
+        "catalog": "images/makarena/makarena-p03-catalogo.webp",
+        "clean": "images/makarena/makarena-p03-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      3
+    ],
+    "appearances": [
+      {
+        "page": 3,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          575,
+          2415,
+          1144
+        ],
+        "manual_fix": [
+          "material"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-040",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 040",
+    "name": "ZOE",
+    "names_read": [
+      "ZOE"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p04-limpia.webp",
+    "images": [
+      {
+        "page": 4,
+        "catalog": "images/makarena/makarena-p04-catalogo.webp",
+        "clean": "images/makarena/makarena-p04-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      4
+    ],
+    "appearances": [
+      {
+        "page": 4,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          477,
+          2415,
+          1166
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-002",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 002",
+    "name": "SOFIA",
+    "names_read": [
+      "SOFIA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p05-limpia.webp",
+    "images": [
+      {
+        "page": 5,
+        "catalog": "images/makarena/makarena-p05-catalogo.webp",
+        "clean": "images/makarena/makarena-p05-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CINTURÓN CINTURÓN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      5
+    ],
+    "appearances": [
+      {
+        "page": 5,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          286,
+          2381,
+          831
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cinturon",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": null,
+    "name": "CINTURÓN",
+    "names_read": [
+      "CINTURÓN"
+    ],
+    "price": 30000,
+    "prices_seen": [
+      30000
+    ],
+    "currency": "COP",
+    "material": "Elástico",
+    "materials_seen": [
+      "Elástico"
+    ],
+    "sizes_text": "única",
+    "sizes_inferred": [],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p05-limpia.webp",
+    "images": [
+      {
+        "page": 5,
+        "catalog": "images/makarena/makarena-p05-catalogo.webp",
+        "clean": "images/makarena/makarena-p05-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 30000,
+        "look_with": [
+          "VS 002 SOFIA"
+        ]
+      },
+      {
+        "page": 9,
+        "catalog": "images/makarena/makarena-p09-catalogo.webp",
+        "clean": "images/makarena/makarena-p09-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 30000,
+        "look_with": [
+          "VS 020 AMOROSA"
+        ]
+      },
+      {
+        "page": 18,
+        "catalog": "images/makarena/makarena-p18-catalogo.webp",
+        "clean": null,
+        "clean_status": "no_hay_ventana_libre",
+        "price_in_this_photo": 30000,
+        "look_with": [
+          "VS 005 HELENA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      5,
+      9,
+      18
+    ],
+    "appearances": [
+      {
+        "page": 5,
+        "slot": 2,
+        "price": 30000,
+        "sizes_text": "única",
+        "material": "Elástico",
+        "colors_text": "varios",
+        "label_box": [
+          1630,
+          2033,
+          2419,
+          2597
+        ],
+        "manual_fix": [
+          "material",
+          "sizes"
+        ]
+      },
+      {
+        "page": 9,
+        "slot": 2,
+        "price": 30000,
+        "sizes_text": "única",
+        "material": "Elástico",
+        "colors_text": "varios",
+        "label_box": [
+          1630,
+          1550,
+          2419,
+          2114
+        ],
+        "manual_fix": [
+          "material",
+          "sizes"
+        ]
+      },
+      {
+        "page": 18,
+        "slot": 2,
+        "price": 30000,
+        "sizes_text": "única",
+        "material": "Elástico",
+        "colors_text": "varios",
+        "label_box": [
+          1463,
+          2210,
+          2415,
+          2808
+        ],
+        "manual_fix": [
+          "material",
+          "sizes"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-206",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 206",
+    "name": "DINAMARCA",
+    "names_read": [
+      "DINAMARCA"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "Seda fría",
+    "materials_seen": [
+      "Seda fría"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p06-limpia.webp",
+    "images": [
+      {
+        "page": 6,
+        "catalog": "images/makarena/makarena-p06-catalogo.webp",
+        "clean": "images/makarena/makarena-p06-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      6
+    ],
+    "appearances": [
+      {
+        "page": 6,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "Seda fría",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          776,
+          2471,
+          1360
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-004",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 004",
+    "name": "DANIELA",
+    "names_read": [
+      "DANIELA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p07-limpia.webp",
+    "images": [
+      {
+        "page": 7,
+        "catalog": "images/makarena/makarena-p07-catalogo.webp",
+        "clean": "images/makarena/makarena-p07-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      7
+    ],
+    "appearances": [
+      {
+        "page": 7,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1103,
+          2437,
+          1984,
+          2983
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-031",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 031",
+    "name": "DINA",
+    "names_read": [
+      "DINA"
+    ],
+    "price": 110000,
+    "prices_seen": [
+      110000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p08-limpia.webp",
+    "images": [
+      {
+        "page": 8,
+        "catalog": "images/makarena/makarena-p08-catalogo.webp",
+        "clean": "images/makarena/makarena-p08-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 110000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      8
+    ],
+    "appearances": [
+      {
+        "page": 8,
+        "slot": 1,
+        "price": 110000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          770,
+          2415,
+          1315
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-020",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 020",
+    "name": "AMOROSA",
+    "names_read": [
+      "AMOROSA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Algodón",
+    "materials_seen": [
+      "Algodón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p09-limpia.webp",
+    "images": [
+      {
+        "page": 9,
+        "catalog": "images/makarena/makarena-p09-catalogo.webp",
+        "clean": "images/makarena/makarena-p09-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CINTURÓN CINTURÓN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      9
+    ],
+    "appearances": [
+      {
+        "page": 9,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón",
+        "colors_text": "varios",
+        "label_box": [
+          1621,
+          368,
+          2415,
+          913
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-008",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 008",
+    "name": "SAHARA",
+    "names_read": [
+      "SAHARA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p10-limpia.webp",
+    "images": [
+      {
+        "page": 10,
+        "catalog": "images/makarena/makarena-p10-catalogo.webp",
+        "clean": "images/makarena/makarena-p10-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "SH 035 VALENTINA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      10
+    ],
+    "appearances": [
+      {
+        "page": 10,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          239,
+          2380,
+          907
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-sh-035",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "SH 035",
+    "name": "VALENTINA",
+    "names_read": [
+      "VALENTINA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Dril licrado",
+    "materials_seen": [
+      "Dril licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p10-limpia.webp",
+    "images": [
+      {
+        "page": 10,
+        "catalog": "images/makarena/makarena-p10-catalogo.webp",
+        "clean": "images/makarena/makarena-p10-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 008 SAHARA"
+        ]
+      },
+      {
+        "page": 13,
+        "catalog": "images/makarena/makarena-p13-catalogo.webp",
+        "clean": "images/makarena/makarena-p13-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 015 DOHA"
+        ]
+      },
+      {
+        "page": 16,
+        "catalog": "images/makarena/makarena-p16-catalogo.webp",
+        "clean": "images/makarena/makarena-p16-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 012 GERO"
+        ]
+      },
+      {
+        "page": 17,
+        "catalog": "images/makarena/makarena-p17-catalogo.webp",
+        "clean": "images/makarena/makarena-p17-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 116 CARTAGENA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      10,
+      13,
+      16,
+      17
+    ],
+    "appearances": [
+      {
+        "page": 10,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1629,
+          1837,
+          2471,
+          2384
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 13,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1625,
+          2127,
+          2467,
+          2674
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 16,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1526,
+          2410,
+          2467,
+          2969
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 17,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          2132,
+          2467,
+          2679
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "4 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-009",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 009",
+    "name": "CONCIERTO",
+    "names_read": [
+      "CONCIERTO"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p11-catalogo.webp",
+    "images": [
+      {
+        "page": 11,
+        "catalog": "images/makarena/makarena-p11-catalogo.webp",
+        "clean": null,
+        "clean_status": "no_hay_ventana_libre",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      11
+    ],
+    "appearances": [
+      {
+        "page": 11,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1167,
+          2413,
+          2167,
+          3009
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "photo_only_with_catalog_label",
+        "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+      }
+    ],
+    "image_has_catalog_label": true,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-005",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 005",
+    "name": "GRECIA",
+    "names_read": [
+      "GRECIA"
+    ],
+    "price": 90000,
+    "prices_seen": [
+      90000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p12-catalogo.webp",
+    "images": [
+      {
+        "page": 12,
+        "catalog": "images/makarena/makarena-p12-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 90000,
+        "look_with": [
+          "FL 302 PRAGA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      12
+    ],
+    "appearances": [
+      {
+        "page": 12,
+        "slot": 1,
+        "price": 90000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          399,
+          2380,
+          1068
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "photo_only_with_catalog_label",
+        "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+      }
+    ],
+    "image_has_catalog_label": true,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-fl-302",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "FL 302",
+    "name": "PRAGA",
+    "names_read": [
+      "PRAGA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Dril licrado",
+    "materials_seen": [
+      "Dril licrado"
+    ],
+    "sizes_text": null,
+    "sizes_inferred": [],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p15-limpia.webp",
+    "images": [
+      {
+        "page": 12,
+        "catalog": "images/makarena/makarena-p12-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 005 GRECIA"
+        ]
+      },
+      {
+        "page": 15,
+        "catalog": "images/makarena/makarena-p15-catalogo.webp",
+        "clean": "images/makarena/makarena-p15-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 416 VANIA"
+        ]
+      },
+      {
+        "page": 26,
+        "catalog": "images/makarena/makarena-p26-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 012 GERO"
+        ]
+      }
+    ],
+    "catalogPages": [
+      12,
+      15,
+      26
+    ],
+    "appearances": [
+      {
+        "page": 12,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 24",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1630,
+          1968,
+          2419,
+          2514
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 15,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 24",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          2750,
+          2415,
+          3295
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 26,
+        "slot": 90,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1640,
+          2220,
+          2806,
+          2830
+        ],
+        "manual_fix": [
+          "etiqueta_manual"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "sizes_conflict",
+        "detail": [
+          {
+            "page": 12,
+            "sizes": "10 a 24"
+          },
+          {
+            "page": 15,
+            "sizes": "10 a 24"
+          },
+          {
+            "page": 26,
+            "sizes": "10 a 26"
+          }
+        ]
+      },
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "bloqueado_por_inconsistencia",
+    "blocking_flags": [
+      "sizes_conflict"
+    ]
+  },
+  {
+    "id": "makarena-bl-015",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 015",
+    "name": "DOHA",
+    "names_read": [
+      "DOHA"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p13-limpia.webp",
+    "images": [
+      {
+        "page": 13,
+        "catalog": "images/makarena/makarena-p13-catalogo.webp",
+        "clean": "images/makarena/makarena-p13-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "SH 035 VALENTINA"
+        ]
+      },
+      {
+        "page": 24,
+        "catalog": "images/makarena/makarena-p24-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 130 BERLIN"
+        ]
+      },
+      {
+        "page": 39,
+        "catalog": "images/makarena/makarena-p39-catalogo.webp",
+        "clean": "images/makarena/makarena-p39-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 111 CAROLA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      13,
+      24,
+      39
+    ],
+    "appearances": [
+      {
+        "page": 13,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1468,
+          437,
+          2415,
+          1267
+        ],
+        "manual_fix": [
+          "material"
+        ]
+      },
+      {
+        "page": 24,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          395,
+          2415,
+          992
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 39,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          428,
+          2415,
+          976
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-416",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 416",
+    "name": "VANIA",
+    "names_read": [
+      "VANIA"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p14-limpia.webp",
+    "images": [
+      {
+        "page": 14,
+        "catalog": "images/makarena/makarena-p14-catalogo.webp",
+        "clean": "images/makarena/makarena-p14-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 114 CATAR"
+        ]
+      },
+      {
+        "page": 15,
+        "catalog": "images/makarena/makarena-p15-catalogo.webp",
+        "clean": "images/makarena/makarena-p15-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "FL 302 PRAGA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      14,
+      15
+    ],
+    "appearances": [
+      {
+        "page": 14,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          318,
+          2415,
+          920
+        ],
+        "manual_fix": [
+          "material"
+        ]
+      },
+      {
+        "page": 15,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          361,
+          2415,
+          906
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-114",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 114",
+    "name": "CATAR",
+    "names_read": [
+      "CATAR"
+    ],
+    "price": 90000,
+    "prices_seen": [
+      90000
+    ],
+    "currency": "COP",
+    "material": "Seda fría",
+    "materials_seen": [
+      "Seda fría"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p14-limpia.webp",
+    "images": [
+      {
+        "page": 14,
+        "catalog": "images/makarena/makarena-p14-catalogo.webp",
+        "clean": "images/makarena/makarena-p14-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 90000,
+        "look_with": [
+          "BL 416 VANIA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      14
+    ],
+    "appearances": [
+      {
+        "page": 14,
+        "slot": 2,
+        "price": 90000,
+        "sizes_text": "10 a 24",
+        "material": "Seda fría",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          1864,
+          2415,
+          2409
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-012",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 012",
+    "name": "GERO",
+    "names_read": [
+      "GERO"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "Algodón spandex",
+    "materials_seen": [
+      "Algodón spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p16-limpia.webp",
+    "images": [
+      {
+        "page": 16,
+        "catalog": "images/makarena/makarena-p16-catalogo.webp",
+        "clean": "images/makarena/makarena-p16-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "SH 035 VALENTINA"
+        ]
+      },
+      {
+        "page": 26,
+        "catalog": "images/makarena/makarena-p26-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "FL 302 PRAGA"
+        ]
+      },
+      {
+        "page": 38,
+        "catalog": "images/makarena/makarena-p38-catalogo.webp",
+        "clean": "images/makarena/makarena-p38-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 1001 MILAN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      16,
+      26,
+      38
+    ],
+    "appearances": [
+      {
+        "page": 16,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          284,
+          2415,
+          830
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 26,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1471,
+          479,
+          2415,
+          1085
+        ],
+        "manual_fix": [
+          "price"
+        ]
+      },
+      {
+        "page": 38,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          549,
+          2415,
+          1095
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-116",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 116",
+    "name": "CARTAGENA",
+    "names_read": [
+      "CARTAGENA"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "Algodón spandex",
+    "materials_seen": [
+      "Algodón spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p17-limpia.webp",
+    "images": [
+      {
+        "page": 17,
+        "catalog": "images/makarena/makarena-p17-catalogo.webp",
+        "clean": "images/makarena/makarena-p17-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "SH 035 VALENTINA"
+        ]
+      },
+      {
+        "page": 30,
+        "catalog": "images/makarena/makarena-p30-catalogo.webp",
+        "clean": "images/makarena/makarena-p30-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 120 CAMBRIDGE"
+        ]
+      }
+    ],
+    "catalogPages": [
+      17,
+      30
+    ],
+    "appearances": [
+      {
+        "page": 17,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1497,
+          610,
+          2486,
+          1173
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 30,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          799,
+          2486,
+          1390
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-005",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 005",
+    "name": "HELENA",
+    "names_read": [
+      "HELENA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p18-catalogo.webp",
+    "images": [
+      {
+        "page": 18,
+        "catalog": "images/makarena/makarena-p18-catalogo.webp",
+        "clean": null,
+        "clean_status": "no_hay_ventana_libre",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CINTURÓN CINTURÓN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      18
+    ],
+    "appearances": [
+      {
+        "page": 18,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1621,
+          512,
+          2381,
+          1060
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "photo_only_with_catalog_label",
+        "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+      }
+    ],
+    "image_has_catalog_label": true,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-201",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 201",
+    "name": "PRIMAVERAL",
+    "names_read": [
+      "PRIMAVERAL"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p19-limpia.webp",
+    "images": [
+      {
+        "page": 19,
+        "catalog": "images/makarena/makarena-p19-catalogo.webp",
+        "clean": "images/makarena/makarena-p19-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      19
+    ],
+    "appearances": [
+      {
+        "page": 19,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          842,
+          2506,
+          1509
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-217",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 217",
+    "name": "PATY",
+    "names_read": [
+      "PATY"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "Rayón",
+    "materials_seen": [
+      "Rayón"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p20-limpia.webp",
+    "images": [
+      {
+        "page": 20,
+        "catalog": "images/makarena/makarena-p20-catalogo.webp",
+        "clean": "images/makarena/makarena-p20-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      20
+    ],
+    "appearances": [
+      {
+        "page": 20,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "Rayón",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          351,
+          2415,
+          896
+        ],
+        "manual_fix": [
+          "prefix"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-vs-030",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "VS 030",
+    "name": "BIANCA",
+    "names_read": [
+      "BIANCA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Seda fría",
+    "materials_seen": [
+      "Seda fría"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p21-limpia.webp",
+    "images": [
+      {
+        "page": 21,
+        "catalog": "images/makarena/makarena-p21-catalogo.webp",
+        "clean": "images/makarena/makarena-p21-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 100000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      21
+    ],
+    "appearances": [
+      {
+        "page": 21,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 24",
+        "material": "Seda fría",
+        "colors_text": "varios",
+        "label_box": [
+          1621,
+          1523,
+          2415,
+          2097
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-003",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 003",
+    "name": "PAULA",
+    "names_read": [
+      "PAULA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p22-limpia.webp",
+    "images": [
+      {
+        "page": 22,
+        "catalog": "images/makarena/makarena-p22-catalogo.webp",
+        "clean": "images/makarena/makarena-p22-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "PL 103 KARINA"
+        ]
+      },
+      {
+        "page": 34,
+        "catalog": "images/makarena/makarena-p34-catalogo.webp",
+        "clean": "images/makarena/makarena-p34-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "PL 115 VIOLETA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      22,
+      34
+    ],
+    "appearances": [
+      {
+        "page": 22,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          679,
+          2380,
+          1286
+        ],
+        "manual_fix": [
+          "material"
+        ]
+      },
+      {
+        "page": 34,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1626,
+          754,
+          2380,
+          1299
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-103",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 103",
+    "name": "KARINA",
+    "names_read": [
+      "KARINA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Pana spandex",
+    "materials_seen": [
+      "Pana spandex"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p22-limpia.webp",
+    "images": [
+      {
+        "page": 22,
+        "catalog": "images/makarena/makarena-p22-catalogo.webp",
+        "clean": "images/makarena/makarena-p22-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 003 PAULA"
+        ]
+      },
+      {
+        "page": 27,
+        "catalog": "images/makarena/makarena-p27-catalogo.webp",
+        "clean": "images/makarena/makarena-p27-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 115 GEMA"
+        ]
+      },
+      {
+        "page": 28,
+        "catalog": "images/makarena/makarena-p28-catalogo.webp",
+        "clean": "images/makarena/makarena-p28-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 010 DUBAI"
+        ]
+      },
+      {
+        "page": 35,
+        "catalog": "images/makarena/makarena-p35-catalogo.webp",
+        "clean": "images/makarena/makarena-p35-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 115 GEMA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      22,
+      27,
+      28,
+      35
+    ],
+    "appearances": [
+      {
+        "page": 22,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          2243,
+          2415,
+          2788
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 27,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1542,
+          1803,
+          2380,
+          2274
+        ],
+        "manual_fix": [
+          "colors"
+        ]
+      },
+      {
+        "page": 28,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1463,
+          2450,
+          2419,
+          3031
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 35,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": null,
+        "manual_fix": [
+          "colors",
+          "material",
+          "name",
+          "number",
+          "prefix",
+          "price",
+          "sizes"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "4 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-108",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 108",
+    "name": "TERESA",
+    "names_read": [
+      "TERESA"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Pana",
+    "materials_seen": [
+      "Pana"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p23-limpia.webp",
+    "images": [
+      {
+        "page": 23,
+        "catalog": "images/makarena/makarena-p23-catalogo.webp",
+        "clean": "images/makarena/makarena-p23-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "PL 130 BERLIN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      23
+    ],
+    "appearances": [
+      {
+        "page": 23,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 26",
+        "material": "Pana",
+        "colors_text": "varios",
+        "label_box": [
+          1524,
+          682,
+          2416,
+          1255
+        ],
+        "manual_fix": [
+          "material",
+          "price"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-101",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 101",
+    "name": "ATLETICA",
+    "names_read": [
+      "ATLETICA"
+    ],
+    "price": 25000,
+    "prices_seen": [
+      25000
+    ],
+    "currency": "COP",
+    "material": "Suplex",
+    "materials_seen": [
+      "Suplex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p23-limpia.webp",
+    "images": [
+      {
+        "page": 23,
+        "catalog": "images/makarena/makarena-p23-catalogo.webp",
+        "clean": "images/makarena/makarena-p23-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 25000,
+        "look_with": [
+          "BL 108 TERESA",
+          "PL 130 BERLIN"
+        ]
+      },
+      {
+        "page": 25,
+        "catalog": "images/makarena/makarena-p25-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 25000,
+        "look_with": [
+          "BL 114 NORUEGA",
+          "PL 130 BERLIN"
+        ]
+      },
+      {
+        "page": 31,
+        "catalog": "images/makarena/makarena-p31-catalogo.webp",
+        "clean": "images/makarena/makarena-p31-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 25000,
+        "look_with": [
+          "CH 301 UNIVERSO",
+          "SH 701 FIESTA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      23,
+      25,
+      31
+    ],
+    "appearances": [
+      {
+        "page": 23,
+        "slot": 2,
+        "price": 25000,
+        "sizes_text": "10 a 24",
+        "material": "Suplex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          1576,
+          2415,
+          2122
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 25,
+        "slot": 2,
+        "price": 25000,
+        "sizes_text": "10 a 24",
+        "material": "Suplex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          1721,
+          2415,
+          2428
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 31,
+        "slot": 2,
+        "price": 25000,
+        "sizes_text": "10 a 24",
+        "material": "Suplex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          1735,
+          2415,
+          2280
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-130",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 130",
+    "name": "BERLIN",
+    "names_read": [
+      "BERLIN"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p23-limpia.webp",
+    "images": [
+      {
+        "page": 23,
+        "catalog": "images/makarena/makarena-p23-catalogo.webp",
+        "clean": "images/makarena/makarena-p23-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "BL 108 TERESA"
+        ]
+      },
+      {
+        "page": 24,
+        "catalog": "images/makarena/makarena-p24-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 015 DOHA"
+        ]
+      },
+      {
+        "page": 25,
+        "catalog": "images/makarena/makarena-p25-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "BL 114 NORUEGA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      23,
+      24,
+      25
+    ],
+    "appearances": [
+      {
+        "page": 23,
+        "slot": 3,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1626,
+          2465,
+          2380,
+          3010
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 24,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1511,
+          2474,
+          2380,
+          3059
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 25,
+        "slot": 3,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1626,
+          2653,
+          2380,
+          3199
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-114",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 114",
+    "name": "NORUEGA",
+    "names_read": [
+      "NORUEGA"
+    ],
+    "price": 70000,
+    "prices_seen": [
+      70000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p25-catalogo.webp",
+    "images": [
+      {
+        "page": 25,
+        "catalog": "images/makarena/makarena-p25-catalogo.webp",
+        "clean": null,
+        "clean_status": "sin_rostro_detectado",
+        "price_in_this_photo": 70000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "PL 130 BERLIN"
+        ]
+      }
+    ],
+    "catalogPages": [
+      25
+    ],
+    "appearances": [
+      {
+        "page": 25,
+        "slot": 1,
+        "price": 70000,
+        "sizes_text": "10 a 24",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          359,
+          2388,
+          1027
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "photo_only_with_catalog_label",
+        "detail": "No hay recorte libre de etiquetas que conserve la cara de la modelo; solo existe la foto del catálogo con su etiqueta"
+      }
+    ],
+    "image_has_catalog_label": true,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-115",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 115",
+    "name": "GEMA",
+    "names_read": [
+      "GEMA"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "Algodón spandex",
+    "materials_seen": [
+      "Algodón spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p27-limpia.webp",
+    "images": [
+      {
+        "page": 27,
+        "catalog": "images/makarena/makarena-p27-catalogo.webp",
+        "clean": "images/makarena/makarena-p27-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 103 KARINA"
+        ]
+      },
+      {
+        "page": 35,
+        "catalog": "images/makarena/makarena-p35-catalogo.webp",
+        "clean": "images/makarena/makarena-p35-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 103 KARINA"
+        ]
+      },
+      {
+        "page": 41,
+        "catalog": "images/makarena/makarena-p41-catalogo.webp",
+        "clean": "images/makarena/makarena-p41-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 111 CAROLA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      27,
+      35,
+      41
+    ],
+    "appearances": [
+      {
+        "page": 27,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1461,
+          607,
+          2415,
+          1270
+        ],
+        "manual_fix": [
+          "price"
+        ]
+      },
+      {
+        "page": 35,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          562,
+          2415,
+          1109
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 41,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1470,
+          626,
+          2415,
+          1209
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-010",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 010",
+    "name": "DUBAI",
+    "names_read": [
+      "DUBAI"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p28-limpia.webp",
+    "images": [
+      {
+        "page": 28,
+        "catalog": "images/makarena/makarena-p28-catalogo.webp",
+        "clean": "images/makarena/makarena-p28-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 103 KARINA"
+        ]
+      },
+      {
+        "page": 29,
+        "catalog": "images/makarena/makarena-p29-catalogo.webp",
+        "clean": "images/makarena/makarena-p29-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 115 VIOLETA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      28,
+      29
+    ],
+    "appearances": [
+      {
+        "page": 28,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": null,
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          409,
+          2415,
+          1033
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 29,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          265,
+          2415,
+          811
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-115",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 115",
+    "name": "VIOLETA",
+    "names_read": [
+      "VIOLETA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Dril licrado",
+    "materials_seen": [
+      "Dril licrado"
+    ],
+    "sizes_text": null,
+    "sizes_inferred": [],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p29-limpia.webp",
+    "images": [
+      {
+        "page": 29,
+        "catalog": "images/makarena/makarena-p29-catalogo.webp",
+        "clean": "images/makarena/makarena-p29-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 010 DUBAI"
+        ]
+      },
+      {
+        "page": 34,
+        "catalog": "images/makarena/makarena-p34-catalogo.webp",
+        "clean": "images/makarena/makarena-p34-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 003 PAULA"
+        ]
+      },
+      {
+        "page": 36,
+        "catalog": "images/makarena/makarena-p36-catalogo.webp",
+        "clean": "images/makarena/makarena-p36-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 122 BASICA",
+          "CH 604 FASHION"
+        ]
+      }
+    ],
+    "catalogPages": [
+      29,
+      34,
+      36
+    ],
+    "appearances": [
+      {
+        "page": 29,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          2060,
+          2415,
+          2607
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 34,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1553,
+          2248,
+          2415,
+          2825
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 36,
+        "slot": 3,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": null,
+        "manual_fix": [
+          "colors",
+          "material",
+          "name",
+          "number",
+          "prefix",
+          "price",
+          "sizes"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "sizes_conflict",
+        "detail": [
+          {
+            "page": 29,
+            "sizes": "10 a 26"
+          },
+          {
+            "page": 34,
+            "sizes": "10 a 24"
+          },
+          {
+            "page": 36,
+            "sizes": "10 a 26"
+          }
+        ]
+      },
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "bloqueado_por_inconsistencia",
+    "blocking_flags": [
+      "sizes_conflict"
+    ]
+  },
+  {
+    "id": "makarena-pl-120",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 120",
+    "name": "CAMBRIDGE",
+    "names_read": [
+      "CAMBRIDGE"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Pana spandex",
+    "materials_seen": [
+      "Pana spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p30-limpia.webp",
+    "images": [
+      {
+        "page": 30,
+        "catalog": "images/makarena/makarena-p30-catalogo.webp",
+        "clean": "images/makarena/makarena-p30-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 116 CARTAGENA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      30
+    ],
+    "appearances": [
+      {
+        "page": 30,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1528,
+          2274,
+          2483,
+          2841
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-ch-301",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CH 301",
+    "name": "UNIVERSO",
+    "names_read": [
+      "UNIVERSO"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Scuba",
+    "materials_seen": [
+      "Scuba"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p31-limpia.webp",
+    "images": [
+      {
+        "page": 31,
+        "catalog": "images/makarena/makarena-p31-catalogo.webp",
+        "clean": "images/makarena/makarena-p31-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "SH 701 FIESTA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      31
+    ],
+    "appearances": [
+      {
+        "page": 31,
+        "slot": 1,
+        "price": 100000,
+        "sizes_text": "10 a 24",
+        "material": "Scuba",
+        "colors_text": "varios",
+        "label_box": [
+          412,
+          104,
+          1200,
+          649
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-sh-701",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "SH 701",
+    "name": "FIESTA",
+    "names_read": [
+      "FIESTA"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "Suplex",
+    "materials_seen": [
+      "Suplex"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p31-limpia.webp",
+    "images": [
+      {
+        "page": 31,
+        "catalog": "images/makarena/makarena-p31-catalogo.webp",
+        "clean": "images/makarena/makarena-p31-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "BL 101 ATLETICA",
+          "CH 301 UNIVERSO"
+        ]
+      }
+    ],
+    "catalogPages": [
+      31
+    ],
+    "appearances": [
+      {
+        "page": 31,
+        "slot": 3,
+        "price": 45000,
+        "sizes_text": "10 a 26",
+        "material": "Suplex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          2612,
+          2415,
+          3157
+        ],
+        "manual_fix": [
+          "material"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-117",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 117",
+    "name": "CALI",
+    "names_read": [
+      "CALI"
+    ],
+    "price": 45000,
+    "prices_seen": [
+      45000
+    ],
+    "currency": "COP",
+    "material": "Algodón spandex",
+    "materials_seen": [
+      "Algodón spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p32-limpia.webp",
+    "images": [
+      {
+        "page": 32,
+        "catalog": "images/makarena/makarena-p32-catalogo.webp",
+        "clean": "images/makarena/makarena-p32-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 45000,
+        "look_with": [
+          "PL 205 CANELA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      32
+    ],
+    "appearances": [
+      {
+        "page": 32,
+        "slot": 1,
+        "price": 45000,
+        "sizes_text": "10 a 24",
+        "material": "Algodón spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          606,
+          2415,
+          1159
+        ],
+        "manual_fix": [
+          "price"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-205",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 205",
+    "name": "CANELA",
+    "names_read": [
+      "CANELA"
+    ],
+    "price": 80000,
+    "prices_seen": [
+      80000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p32-limpia.webp",
+    "images": [
+      {
+        "page": 32,
+        "catalog": "images/makarena/makarena-p32-catalogo.webp",
+        "clean": "images/makarena/makarena-p32-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 80000,
+        "look_with": [
+          "BL 117 CALI"
+        ]
+      }
+    ],
+    "catalogPages": [
+      32
+    ],
+    "appearances": [
+      {
+        "page": 32,
+        "slot": 2,
+        "price": 80000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          2154,
+          2415,
+          2743
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-205",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 205",
+    "name": "CANELA",
+    "names_read": [
+      "CANELA"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p33-limpia.webp",
+    "images": [
+      {
+        "page": 33,
+        "catalog": "images/makarena/makarena-p33-catalogo.webp",
+        "clean": "images/makarena/makarena-p33-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      33
+    ],
+    "appearances": [
+      {
+        "page": 33,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          872,
+          2415,
+          1419
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-bl-122",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "BL 122",
+    "name": "BASICA",
+    "names_read": [
+      "BASICA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p36-limpia.webp",
+    "images": [
+      {
+        "page": 36,
+        "catalog": "images/makarena/makarena-p36-catalogo.webp",
+        "clean": "images/makarena/makarena-p36-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CH 604 FASHION",
+          "PL 115 VIOLETA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      36
+    ],
+    "appearances": [
+      {
+        "page": 36,
+        "slot": 1,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          375,
+          94,
+          1164,
+          639
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-ch-604",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CH 604",
+    "name": "FASHION",
+    "names_read": [
+      "FASHION"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Pana spandex",
+    "materials_seen": [
+      "Pana spandex"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p36-limpia.webp",
+    "images": [
+      {
+        "page": 36,
+        "catalog": "images/makarena/makarena-p36-catalogo.webp",
+        "clean": "images/makarena/makarena-p36-limpia.webp",
+        "clean_status": "ok_ajustada",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 122 BASICA",
+          "PL 115 VIOLETA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      36
+    ],
+    "appearances": [
+      {
+        "page": 36,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 24",
+        "material": "Pana spandex",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          2058,
+          2415,
+          2523
+        ],
+        "manual_fix": [
+          "colors",
+          "material",
+          "name",
+          "number",
+          "prefix",
+          "price",
+          "sizes"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-ch-402",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CH 402",
+    "name": "LIBANO",
+    "names_read": [
+      "LIBANO"
+    ],
+    "price": 70000,
+    "prices_seen": [
+      70000
+    ],
+    "currency": "COP",
+    "material": "Pana",
+    "materials_seen": [
+      "Pana"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p37-limpia.webp",
+    "images": [
+      {
+        "page": 37,
+        "catalog": "images/makarena/makarena-p37-catalogo.webp",
+        "clean": "images/makarena/makarena-p37-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 70000,
+        "look_with": [
+          "PL 112 NICO"
+        ]
+      },
+      {
+        "page": 40,
+        "catalog": "images/makarena/makarena-p40-catalogo.webp",
+        "clean": "images/makarena/makarena-p40-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 70000,
+        "look_with": [
+          "PL 111 CAROLA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      37,
+      40
+    ],
+    "appearances": [
+      {
+        "page": 37,
+        "slot": 1,
+        "price": 70000,
+        "sizes_text": "10 a 24",
+        "material": "Pana",
+        "colors_text": "varios",
+        "label_box": [
+          1478,
+          402,
+          2415,
+          978
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 40,
+        "slot": 1,
+        "price": 70000,
+        "sizes_text": "10 a 24",
+        "material": "Pana",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          430,
+          2415,
+          1010
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "2 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-112",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 112",
+    "name": "NICO",
+    "names_read": [
+      "NICO"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Dril licrado",
+    "materials_seen": [
+      "Dril licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p37-limpia.webp",
+    "images": [
+      {
+        "page": 37,
+        "catalog": "images/makarena/makarena-p37-catalogo.webp",
+        "clean": "images/makarena/makarena-p37-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CH 402 LIBANO"
+        ]
+      }
+    ],
+    "catalogPages": [
+      37
+    ],
+    "appearances": [
+      {
+        "page": 37,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Dril licrado",
+        "colors_text": "varios",
+        "label_box": [
+          1456,
+          2407,
+          2415,
+          3114
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-1001",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 1001",
+    "name": "MILAN",
+    "names_read": [
+      "MILAN"
+    ],
+    "price": 100000,
+    "prices_seen": [
+      100000
+    ],
+    "currency": "COP",
+    "material": "Tencel",
+    "materials_seen": [
+      "Tencel"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p38-limpia.webp",
+    "images": [
+      {
+        "page": 38,
+        "catalog": "images/makarena/makarena-p38-catalogo.webp",
+        "clean": "images/makarena/makarena-p38-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 100000,
+        "look_with": [
+          "BL 012 GERO"
+        ]
+      }
+    ],
+    "catalogPages": [
+      38
+    ],
+    "appearances": [
+      {
+        "page": 38,
+        "slot": 2,
+        "price": 100000,
+        "sizes_text": "10 a 24",
+        "material": "Tencel",
+        "colors_text": "único",
+        "label_box": [
+          1603,
+          2300,
+          2381,
+          2880
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-pl-111",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "PL 111",
+    "name": "CAROLA",
+    "names_read": [
+      "CAROLA"
+    ],
+    "price": 120000,
+    "prices_seen": [
+      120000
+    ],
+    "currency": "COP",
+    "material": "Chambray licrado",
+    "materials_seen": [
+      "Chambray licrado"
+    ],
+    "sizes_text": "10 a 26",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p39-limpia.webp",
+    "images": [
+      {
+        "page": 39,
+        "catalog": "images/makarena/makarena-p39-catalogo.webp",
+        "clean": "images/makarena/makarena-p39-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 015 DOHA"
+        ]
+      },
+      {
+        "page": 40,
+        "catalog": "images/makarena/makarena-p40-catalogo.webp",
+        "clean": "images/makarena/makarena-p40-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "CH 402 LIBANO"
+        ]
+      },
+      {
+        "page": 41,
+        "catalog": "images/makarena/makarena-p41-catalogo.webp",
+        "clean": "images/makarena/makarena-p41-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 120000,
+        "look_with": [
+          "BL 115 GEMA"
+        ]
+      }
+    ],
+    "catalogPages": [
+      39,
+      40,
+      41
+    ],
+    "appearances": [
+      {
+        "page": 39,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1626,
+          1971,
+          2380,
+          2516
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 40,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1457,
+          1971,
+          2380,
+          2544
+        ],
+        "manual_fix": []
+      },
+      {
+        "page": 41,
+        "slot": 2,
+        "price": 120000,
+        "sizes_text": "10 a 26",
+        "material": "Chambray licrado",
+        "colors_text": "único",
+        "label_box": [
+          1456,
+          2278,
+          2380,
+          2823
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [
+      {
+        "type": "repeated_reference",
+        "detail": "3 apariciones; confirmar a ojo que son fotos del mismo producto"
+      }
+    ],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-211",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 211",
+    "name": "VAINILLA",
+    "names_read": [
+      "VAINILLA"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "varios",
+    "colors": [],
+    "image": "images/makarena/makarena-p42-limpia.webp",
+    "images": [
+      {
+        "page": 42,
+        "catalog": "images/makarena/makarena-p42-catalogo.webp",
+        "clean": "images/makarena/makarena-p42-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      42
+    ],
+    "appearances": [
+      {
+        "page": 42,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "varios",
+        "label_box": [
+          1626,
+          1313,
+          2415,
+          1859
+        ],
+        "manual_fix": []
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  },
+  {
+    "id": "makarena-cj-216",
+    "brand": "MAK@RENA",
+    "collection": "MAK@RENA CURVY",
+    "reference": "CJ 216",
+    "name": "CAMILA",
+    "names_read": [
+      "CAMILA"
+    ],
+    "price": 130000,
+    "prices_seen": [
+      130000
+    ],
+    "currency": "COP",
+    "material": "RIB",
+    "materials_seen": [
+      "RIB"
+    ],
+    "sizes_text": "10 a 24",
+    "sizes_inferred": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "colors_text": "único",
+    "colors": [],
+    "image": "images/makarena/makarena-p43-limpia.webp",
+    "images": [
+      {
+        "page": 43,
+        "catalog": "images/makarena/makarena-p43-catalogo.webp",
+        "clean": "images/makarena/makarena-p43-limpia.webp",
+        "clean_status": "ok",
+        "price_in_this_photo": 130000,
+        "look_with": []
+      }
+    ],
+    "catalogPages": [
+      43
+    ],
+    "appearances": [
+      {
+        "page": 43,
+        "slot": 1,
+        "price": 130000,
+        "sizes_text": "10 a 24",
+        "material": "RIB",
+        "colors_text": "único",
+        "label_box": [
+          1626,
+          1550,
+          2381,
+          2095
+        ],
+        "manual_fix": [
+          "prefix"
+        ]
+      }
+    ],
+    "active": false,
+    "verified": false,
+    "flags": [],
+    "image_has_catalog_label": false,
+    "review_status": "listo_para_validacion_del_negocio",
+    "blocking_flags": []
+  }
+]

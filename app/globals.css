@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "@fontsource-variable/jost";
+@import "@fontsource/cormorant-garamond/300.css";
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/400-italic.css";
+
+/* ═══════════════════════════════════════════════════════════════
+   Sistema de diseño PLUS MODA 2026
+   Paleta aprobada en el brief. Ningún color se usa fuera de aquí.
+   ═══════════════════════════════════════════════════════════════ */
+@theme {
+  /* color */
+  --color-rose: #b97886;        /* palo de rosa — acento sobre superficies y fondos */
+  --color-rose-deep: #a86574;   /* palo de rosa en interacción */
+  /* Mismo tono, oscurecido hasta 4,56:1 sobre marfil: el palo de rosa original
+     se queda en 3,27:1 y no cumple WCAG AA en texto pequeño. */
+  --color-rose-ink: #99636f;
+  --color-powder: #e8c8cd;      /* rosa empolvado */
+  --color-ivory: #fcf8f7;       /* marfil rosado — fondo */
+  --color-wine: #68434d;        /* vino rosado — profundidad */
+  --color-wine-deep: #523640;   /* vino en interacción */
+  --color-sand: #e4d2d2;        /* rosa arena — superficie */
+  --color-ink: #33272a;         /* texto profundo */
+  /* el aire alrededor de una fotografía: igual al fondo, nunca una franja */
+  --color-air: #fcf8f7;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Jost Variable", "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  --line: color-mix(in srgb, var(--color-ink) 14%, transparent);
+  --line-soft: color-mix(in srgb, var(--color-ink) 7%, transparent);
+  --pad: clamp(1.15rem, 4vw, 3.25rem);
+  --maxw: 92rem;
+  /* altura de la foto en la retícula justificada */
+  --row-min: 17rem;
+  --row-max: 30rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.012em;
+  margin: 0;
+}
+::selection { background: var(--color-powder); color: var(--color-wine); }
+:focus-visible { outline: 2px solid var(--color-rose); outline-offset: 3px; }
+
+.container-x { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--pad); }
+
+/* tipografía de apoyo */
+.eyebrow {
+  font-size: 0.66rem; letter-spacing: 0.3em; text-transform: uppercase;
+  font-weight: 500; color: var(--color-rose-ink);
+}
+/* Sobre rosa arena o rosa empolvado el palo de rosa se queda en 3,3:1.
+   En esas superficies el acento pasa al vino, que llega a 5,8:1. */
+.bg-sand .eyebrow, .bg-powder .eyebrow { color: var(--color-wine); }
+.display { font-family: var(--font-display); font-weight: 400; line-height: 1.04; letter-spacing: -0.012em; }
+.display em { font-style: italic; color: var(--color-rose); font-weight: 300; }
+/* Sobre fondo oscuro el palo de rosa sí cumple, así que allí se conserva. */
+.band .display em, .on-dark .display em { color: var(--color-powder); }
+
+/* botones */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  min-height: 3rem; padding: 0.8rem 1.9rem;
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase;
+  border: 1px solid transparent; text-align: center; cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+.btn svg { width: 17px; height: 17px; flex: 0 0 auto; }
+.btn-wine { background: var(--color-wine); color: var(--color-ivory); }
+.btn-wine:hover { background: var(--color-wine-deep); }
+.btn-rose { background: var(--color-rose); color: #fff; }
+.btn-rose:hover { background: var(--color-rose-deep); }
+.btn-line { border-color: var(--color-ink); color: var(--color-ink); }
+.btn-line:hover { background: var(--color-ink); color: var(--color-ivory); }
+.btn-ghost { border-color: color-mix(in srgb, var(--color-ivory) 50%, transparent); color: var(--color-ivory); }
+.btn-ghost:hover { background: var(--color-ivory); color: var(--color-wine); }
+.btn-sm { min-height: 2.5rem; padding: 0.55rem 1.15rem; font-size: 0.62rem; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
+
+.lnk {
+  font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500;
+  border-bottom: 1px solid var(--line); padding-bottom: 0.3rem;
+  transition: border-color 0.3s, color 0.3s;
+}
+.lnk:hover { color: var(--color-rose-ink); border-color: var(--color-rose); }
+
+/* ── fotografía ───────────────────────────────────────────────
+   Regla innegociable: la fotografía se muestra completa.
+   Nunca object-fit: cover, nunca una altura que corte la prenda,
+   nunca un transform que saque parte de la foto del marco. */
+.photo { display: block; background: var(--color-air); }
+.photo > img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Retícula justificada: cada fila comparte altura y cada fotografía
+   conserva su proporción exacta, así que no hay recorte ni bandas. */
+.jrow { display: flex; gap: clamp(0.7rem, 1.4vw, 1.2rem); align-items: flex-start; }
+.jrow > * { min-width: 0; }
+.jrow .photo { width: 100%; }
+
+/* Retícula editorial: columnas de altura libre. */
+.ecol { columns: 3; column-gap: clamp(1rem, 2vw, 1.9rem); }
+.ecol > * { break-inside: avoid; margin-bottom: clamp(1.8rem, 3vw, 2.8rem); display: block; }
+
+@media (max-width: 1100px) { .ecol { columns: 2; } }
+@media (max-width: 560px) { .ecol { columns: 2; column-gap: 0.8rem; } }
+
+/* movimiento */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.reveal.in { opacity: 1; transform: none; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-in { animation: fadeUp 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.hero-in-2 { animation: fadeUp 0.9s 0.15s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.hero-in-3 { animation: fadeUp 0.9s 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-in, .hero-in-2, .hero-in-3 { animation: none; }
+}
+
+/* ── retícula justificada ──────────────────────────────────────
+   Cada tarjeta parte de ar × --ph y crece en proporción a su propia ar,
+   así que todas las fotografías de una misma fila acaban con la misma
+   altura y la fila llena el ancho. La fotografía llena su hueco: ni
+   recorte, ni banda, ni hueco sobrante.
+   --ph va en cqw, relativo al ancho real de la retícula, que cambia
+   según haya o no columna de filtros. */
+.jwrap { container-type: inline-size; }
+.jgrid {
+  display: flex; flex-wrap: wrap; justify-content: space-between;
+  column-gap: clamp(0.7rem, 1.3cqw, 1.3rem);
+  row-gap: clamp(1.8rem, 3cqw, 3rem);
+  --ph: 45cqw;
+  /* techo de crecimiento: ninguna fila pasa de 1,22 veces la altura base,
+     así las filas se leen uniformes aunque su contenido sea muy vertical */
+  --ph-max: 1.34;
+}
+.jgrid > * {
+  flex: var(--ar) 1 calc(var(--ar) * var(--ph));
+  max-width: calc(var(--ar) * var(--ph) * var(--ph-max));
+  min-width: 0;
+}
+.jgrid .photo { width: 100%; height: auto; aspect-ratio: var(--ar); }
+/* Relleno invisible: absorbe el sobrante de la última fila para que una
+   tarjeta suelta no se estire a lo ancho de la pantalla. */
+.jgrid::after { content: ""; flex: 1000000 1 0; min-width: 0; }
+
+@container (max-width: 900px) { .jgrid { --ph: 56cqw; } }
+@container (max-width: 620px) { .jgrid { --ph: 80cqw; } }
+
+.ecol .photo { width: 100%; height: auto; }
+.ecol .photo > img { height: auto; }
+
+/* Vista rápida: aparece al apuntar con el ratón; en táctil no estorba. */
+.group:hover .quickbtn,
+.group:focus-within .quickbtn { opacity: 1; transform: translate(-50%, 0); }
+@media (hover: none) { .quickbtn { display: none; } }
