@@ -63,7 +63,7 @@ export default function Home() {
     <>
       {/* ── Portada editorial PLUS MODA ── */}
       <section className="relative isolate w-full overflow-hidden" aria-label="Nuevas colecciones PLUS MODA">
-        <div className="relative min-h-[760px] overflow-hidden bg-[linear-gradient(105deg,#710d39_0%,#92164d_29%,#c77b91_57%,#f8e5e9_82%,#fff3f4_100%)] lg:min-h-[650px] xl:min-h-[700px]">
+        <div className="relative overflow-hidden bg-[linear-gradient(105deg,#710d39_0%,#92164d_29%,#c77b91_57%,#f8e5e9_82%,#fff3f4_100%)] lg:min-h-[650px] xl:min-h-[700px]">
           {/* Halo editorial que integra la modelo con el fondo */}
           <div aria-hidden="true" className="pointer-events-none absolute inset-0">
             <div className="absolute -right-20 top-10 h-[34rem] w-[34rem] rounded-full border-[24px] border-white/20 lg:right-[13%] lg:top-[-8rem] lg:h-[48rem] lg:w-[48rem]" />
@@ -72,7 +72,7 @@ export default function Home() {
           </div>
 
           {/* Modelos editoriales centrales: recurso visual, no ficha de producto */}
-<div className="pointer-events-none absolute bottom-0 left-1/2 z-[1] h-[415px] w-full -translate-x-1/2 sm:h-[495px] lg:left-[53%] lg:h-[95%] lg:w-[47%] lg:-translate-x-1/2 xl:left-[53%]">
+<div className="pointer-events-none absolute bottom-0 left-1/2 z-[1] hidden h-[95%] w-[47%] -translate-x-1/2 lg:left-[53%] lg:block xl:left-[53%]">
   {/* eslint-disable-next-line @next/next/no-img-element */}
   <img
     src="/images/hero/plusmoda-modelo.png"
@@ -82,20 +82,20 @@ export default function Home() {
   />
 </div>
 
-          <div className="relative z-[2] mx-auto grid min-h-[760px] max-w-[1800px] grid-cols-1 items-end px-6 pb-0 pt-12 sm:px-10 lg:min-h-[650px] lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.1fr)_minmax(230px,0.62fr)] lg:items-center lg:px-[clamp(2.5rem,7vw,8rem)] lg:py-10 xl:min-h-[700px]">
+          <div className="relative z-[2] mx-auto grid min-h-0 max-w-[1800px] grid-cols-1 items-start px-5 pb-8 pt-9 sm:px-10 lg:min-h-[650px] lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.1fr)_minmax(230px,0.62fr)] lg:items-center lg:px-[clamp(2.5rem,7vw,8rem)] lg:py-10 xl:min-h-[700px]">
             {/* Titular y llamadas a la acción */}
-            <div className="relative z-[3] self-start pt-3 text-[#fff9f8] lg:self-center lg:pt-0">
+            <div className="relative z-[3] self-start pt-1 text-center text-[#fff9f8] sm:pt-3 lg:self-center lg:pt-0 lg:text-left">
               <span className="inline-flex items-center rounded-full border border-white/75 px-5 py-2 text-[0.62rem] font-semibold uppercase tracking-[0.22em] sm:text-xs">
                 Nuevas colecciones
               </span>
-              <h1 className="display mt-5 max-w-[12ch] text-[clamp(3rem,4.5vw,5rem)] leading-[0.83] tracking-[-0.035em] text-white">
-                <span className="block whitespace-nowrap">Moda que realza</span>
-                <span className="mt-2 block whitespace-nowrap font-light italic text-[#f6cbd5]">tu figura</span>
+              <h1 className="display mx-auto mt-5 max-w-[12ch] text-[clamp(2.65rem,10vw,5rem)] leading-[0.9] tracking-[-0.035em] text-white lg:mx-0 lg:text-[clamp(3rem,4.5vw,5rem)]">
+                <span className="block">Moda que realza</span>
+                <span className="mt-2 block font-light italic text-[#f6cbd5]">tu figura</span>
               </h1>
-              <p className="mt-6 max-w-[39ch] text-sm leading-relaxed text-white/95 sm:text-base lg:text-[1.05rem]">
+              <p className="mx-auto mt-5 max-w-[39ch] text-sm leading-relaxed text-white/95 sm:text-base lg:mx-0 lg:mt-6 lg:text-[1.05rem]">
                 Descubre MAK@RENA CURVY y MORELLY. Encuentra prendas que celebran tu estilo, tus curvas y tu personalidad.
               </p>
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap lg:justify-start">
                 <Link href={BRANDS.makarena.path} className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#fff9f8] px-6 py-3 text-sm font-semibold text-[#79113d] shadow-lg shadow-[#4e0928]/10 transition hover:-translate-y-0.5 hover:bg-white">
                   <ShoppingBag size={18} aria-hidden /> Explorar colecciones <ArrowRight size={17} aria-hidden />
                 </Link>
@@ -103,7 +103,7 @@ export default function Home() {
                   <Sparkles size={17} aria-hidden /> Pruébate con IA
                 </Link>
               </div>
-              <div className="mt-8 hidden max-w-[27rem] grid-cols-3 gap-5 border-t border-white/35 pt-5 sm:grid lg:mt-9">
+              <div className="mx-auto mt-7 hidden max-w-[27rem] grid-cols-3 gap-5 border-t border-white/35 pt-5 sm:grid lg:mx-0 lg:mt-9">
                 {[[String(total), "referencias"], ["10–26", "tallas plus"], ["2", "colecciones"]].map(([n, label]) => (
                   <div key={label}>
                     <div className="display text-3xl leading-none text-white">{n}</div>
@@ -113,19 +113,30 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Columna de beneficios a la derecha */}
-            <div className="relative z-[3] col-start-1 mb-7 mt-[490px] flex flex-col gap-3 sm:mt-[575px] lg:col-start-3 lg:mb-0 lg:mt-0 lg:gap-4">
+            {/* Fotografía en flujo normal en móvil: evita huecos y superposiciones. */}
+            <div className="relative z-[1] mx-auto -mt-1 h-[330px] w-full max-w-[430px] sm:h-[390px] lg:hidden">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/hero/plusmoda-modelo.png"
+                alt="Dos modelos de PLUS MODA luciendo prendas de moda curvy"
+                className="h-full w-full object-contain object-bottom drop-shadow-[0_14px_22px_rgba(70,10,35,0.14)]"
+                fetchPriority="high"
+              />
+            </div>
+
+            {/* Beneficios: dos columnas compactas en móvil y columna lateral en escritorio. */}
+            <div className="relative z-[3] grid grid-cols-2 gap-2.5 lg:col-start-3 lg:mt-0 lg:flex lg:flex-col lg:gap-4">
               {([
                 [Shirt, "Colecciones", "exclusivas"],
                 [Ruler, "Tallas Plus", "hasta la 26"],
                 [Sparkles, "Probador virtual", "con IA"],
                 [ShoppingBag, "Compra fácil", "y rápida"],
               ] as const).map(([Icon, title, detail]) => (
-                <div key={title as string} className="flex items-center gap-3 rounded-2xl border border-white/80 bg-white/80 px-3 py-3 shadow-[0_10px_32px_rgba(112,25,61,0.08)] backdrop-blur-md sm:gap-4 sm:px-4 sm:py-3.5">
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#f3cbd5] text-[#801440] sm:h-14 sm:w-14">
-                    <Icon size={25} strokeWidth={1.7} aria-hidden />
+                <div key={title as string} className="flex min-h-[88px] flex-col items-center justify-center gap-2 rounded-2xl border border-white/80 bg-white/85 px-2 py-3 text-center shadow-[0_10px_32px_rgba(112,25,61,0.08)] backdrop-blur-md sm:min-h-[96px] sm:flex-row sm:gap-3 sm:px-4 sm:text-left lg:justify-start">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f3cbd5] text-[#801440] sm:h-12 sm:w-12 lg:h-14 lg:w-14">
+                    <Icon size={22} strokeWidth={1.7} aria-hidden />
                   </span>
-                  <span className="text-sm leading-tight text-[#24191d]">
+                  <span className="text-xs leading-tight text-[#24191d] sm:text-sm">
                     <strong className="block font-semibold">{title as string}</strong>
                     <span className="mt-1 block text-[#67535a]">{detail as string}</span>
                   </span>
