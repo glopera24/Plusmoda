@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, MessageCircle, MousePointerClick, ShoppingBag } from "lucide-react";
+import { ArrowRight, MessageCircle, MousePointerClick, ShoppingBag, Sparkles, Shirt, Ruler, Truck, ShieldCheck, CreditCard, Headset } from "lucide-react";
 import { Photo, photoAlt } from "@/components/Photo";
 import { ProductCard } from "@/components/ProductCard";
 import { Reveal } from "@/components/Reveal";
@@ -61,47 +61,96 @@ export default function Home() {
 
   return (
     <>
-      {/* ── Portada editorial ── */}
-      <section className="overflow-hidden">
-        <div className="container-x grid grid-cols-1 items-center gap-10 py-12 lg:grid-cols-[1.02fr_0.98fr] lg:gap-16 lg:py-20">
-          <div>
-            <p className="eyebrow hero-in">Moda curvy y plus size · Colombia</p>
-            <h1 className="display hero-in-2 mt-5 text-[3.2rem] leading-[0.98] text-wine sm:text-7xl lg:text-[5.4rem]">
-              Tu estilo<br />no tiene <em>límites</em>
-            </h1>
-            <p className="hero-in-3 mt-7 max-w-[34ch] text-lg leading-relaxed text-ink/70">
-              Dos colecciones con carácter propio, MAK@RENA CURVY y MORELLY, reunidas en una sola boutique.
-              Tallas del 10 al 26.
-            </p>
-            <div className="hero-in-3 mt-9 flex flex-wrap gap-3">
-              <Link href={BRANDS.makarena.path} className="btn btn-wine">Ver MAK@RENA</Link>
-              <Link href={BRANDS.morelly.path} className="btn btn-line">Ver MORELLY</Link>
-            </div>
-            <dl className="hero-in-3 mt-11 flex flex-wrap gap-x-12 gap-y-5 border-t border-sand pt-7">
-              {[
-                [String(total), "referencias"],
-                ["10–26", "rango de tallas"],
-                ["2", "colecciones"],
-              ].map(([n, l]) => (
-                <div key={l}>
-                  <dt className="sr-only">{l}</dt>
-                  <dd className="display text-[2rem] leading-none text-wine">{n}</dd>
-                  <dd className="mt-1.5 text-[0.6rem] uppercase tracking-[0.2em] text-ink/70">{l}</dd>
-                </div>
-              ))}
-            </dl>
+      {/* ── Portada editorial PLUS MODA ── */}
+      <section className="relative isolate w-full overflow-hidden" aria-label="Nuevas colecciones PLUS MODA">
+        <div className="relative min-h-[760px] overflow-hidden bg-[linear-gradient(105deg,#710d39_0%,#92164d_29%,#c77b91_57%,#f8e5e9_82%,#fff3f4_100%)] lg:min-h-[650px] xl:min-h-[700px]">
+          {/* Halo editorial que integra la modelo con el fondo */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+            <div className="absolute -right-20 top-10 h-[34rem] w-[34rem] rounded-full border-[24px] border-white/20 lg:right-[13%] lg:top-[-8rem] lg:h-[48rem] lg:w-[48rem]" />
+            <div className="absolute bottom-0 left-0 h-36 w-full bg-gradient-to-t from-[#5e0a30]/20 to-transparent" />
+            <div className="absolute left-[38%] top-0 hidden h-full w-[35%] bg-gradient-to-r from-[#a13b63]/15 via-[#f4c8d2]/10 to-transparent lg:block" />
           </div>
 
-          <div className="grid grid-cols-2 items-start gap-3 sm:gap-4">
-            {[heroA, heroB].map((p, i) => (
-              <Link key={p.id} href={p.href} className={`group block ${i === 1 ? "mt-8 sm:mt-14" : ""}`}>
-                <Photo image={p.images[0]} alt={photoAlt(p)} priority={i === 0} sizes="(max-width: 1024px) 45vw, 24vw" />
-                <span className="mt-2.5 block text-[0.58rem] uppercase tracking-[0.22em] text-ink/70 transition-colors group-hover:text-[color:var(--color-rose-ink)]">
-                  {p.collection}
-                </span>
-              </Link>
-            ))}
+          {/* Modelos editoriales centrales: recurso visual, no ficha de producto */}
+<div className="pointer-events-none absolute bottom-0 left-1/2 z-[1] h-[415px] w-full -translate-x-1/2 sm:h-[495px] lg:left-[53%] lg:h-[95%] lg:w-[47%] lg:-translate-x-1/2 xl:left-[53%]">
+  {/* eslint-disable-next-line @next/next/no-img-element */}
+  <img
+    src="/images/hero/plusmoda-modelo.png"
+    alt="Dos modelos de PLUS MODA luciendo prendas de moda curvy"
+    className="absolute bottom-0 left-1/2 h-full max-w-none -translate-x-1/2 object-contain object-bottom drop-shadow-[0_18px_28px_rgba(70,10,35,0.12)]"
+    fetchPriority="high"
+  />
+</div>
+
+          <div className="relative z-[2] mx-auto grid min-h-[760px] max-w-[1800px] grid-cols-1 items-end px-6 pb-0 pt-12 sm:px-10 lg:min-h-[650px] lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.1fr)_minmax(230px,0.62fr)] lg:items-center lg:px-[clamp(2.5rem,7vw,8rem)] lg:py-10 xl:min-h-[700px]">
+            {/* Titular y llamadas a la acción */}
+            <div className="relative z-[3] self-start pt-3 text-[#fff9f8] lg:self-center lg:pt-0">
+              <span className="inline-flex items-center rounded-full border border-white/75 px-5 py-2 text-[0.62rem] font-semibold uppercase tracking-[0.22em] sm:text-xs">
+                Nuevas colecciones
+              </span>
+              <h1 className="display mt-5 max-w-[12ch] text-[clamp(3rem,4.5vw,5rem)] leading-[0.83] tracking-[-0.035em] text-white">
+                <span className="block whitespace-nowrap">Moda que realza</span>
+                <span className="mt-2 block whitespace-nowrap font-light italic text-[#f6cbd5]">tu figura</span>
+              </h1>
+              <p className="mt-6 max-w-[39ch] text-sm leading-relaxed text-white/95 sm:text-base lg:text-[1.05rem]">
+                Descubre MAK@RENA CURVY y MORELLY. Encuentra prendas que celebran tu estilo, tus curvas y tu personalidad.
+              </p>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <Link href={BRANDS.makarena.path} className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#fff9f8] px-6 py-3 text-sm font-semibold text-[#79113d] shadow-lg shadow-[#4e0928]/10 transition hover:-translate-y-0.5 hover:bg-white">
+                  <ShoppingBag size={18} aria-hidden /> Explorar colecciones <ArrowRight size={17} aria-hidden />
+                </Link>
+                <Link href={heroA.href} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/90 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/15">
+                  <Sparkles size={17} aria-hidden /> Pruébate con IA
+                </Link>
+              </div>
+              <div className="mt-8 hidden max-w-[27rem] grid-cols-3 gap-5 border-t border-white/35 pt-5 sm:grid lg:mt-9">
+                {[[String(total), "referencias"], ["10–26", "tallas plus"], ["2", "colecciones"]].map(([n, label]) => (
+                  <div key={label}>
+                    <div className="display text-3xl leading-none text-white">{n}</div>
+                    <div className="mt-1.5 text-[0.56rem] uppercase tracking-[0.18em] text-white/80">{label}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Columna de beneficios a la derecha */}
+            <div className="relative z-[3] col-start-1 mb-7 mt-[490px] flex flex-col gap-3 sm:mt-[575px] lg:col-start-3 lg:mb-0 lg:mt-0 lg:gap-4">
+              {([
+                [Shirt, "Colecciones", "exclusivas"],
+                [Ruler, "Tallas Plus", "hasta la 26"],
+                [Sparkles, "Probador virtual", "con IA"],
+                [ShoppingBag, "Compra fácil", "y rápida"],
+              ] as const).map(([Icon, title, detail]) => (
+                <div key={title as string} className="flex items-center gap-3 rounded-2xl border border-white/80 bg-white/80 px-3 py-3 shadow-[0_10px_32px_rgba(112,25,61,0.08)] backdrop-blur-md sm:gap-4 sm:px-4 sm:py-3.5">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#f3cbd5] text-[#801440] sm:h-14 sm:w-14">
+                    <Icon size={25} strokeWidth={1.7} aria-hidden />
+                  </span>
+                  <span className="text-sm leading-tight text-[#24191d]">
+                    <strong className="block font-semibold">{title as string}</strong>
+                    <span className="mt-1 block text-[#67535a]">{detail as string}</span>
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
+        </div>
+
+        {/* Franja inferior de confianza */}
+        <div className="relative z-[4] grid grid-cols-2 gap-y-5 border-t border-[#e8c5ce] bg-[#fff7f8] px-4 py-6 text-[#801440] sm:grid-cols-4 sm:px-8 lg:py-6">
+          {([
+            [Truck, "Envíos en", "toda Colombia"],
+            [ShieldCheck, "Compra segura", "y confiable"],
+            [CreditCard, "Múltiples", "medios de pago"],
+            [Headset, "Atención", "personalizada"],
+          ] as const).map(([Icon, title, detail], i) => (
+            <div key={title as string} className={`flex items-center justify-center gap-3 px-2 sm:px-4 ${i > 0 ? "sm:border-l sm:border-[#d9a2b1]" : ""}`}>
+              <Icon size={34} strokeWidth={1.5} aria-hidden />
+              <span className="text-sm font-medium leading-tight text-[#24191d]">
+                <strong className="block">{title as string}</strong>
+                <span>{detail as string}</span>
+              </span>
+            </div>
+          ))}
         </div>
       </section>
 

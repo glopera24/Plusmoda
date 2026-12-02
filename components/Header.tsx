@@ -73,7 +73,10 @@ export function Header({ nav }: { nav: NavData }) {
             <Menu size={22} aria-hidden />
           </button>
 
-          <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
+          <nav aria-label="Principal" className="hidden items-center gap-5 xl:gap-7 lg:flex">
+            <Link href="/" aria-current={path === "/" ? "page" : undefined} className={`py-7 text-[0.7rem] uppercase tracking-[0.18em] transition-colors hover:text-[color:var(--color-rose-ink)] ${path === "/" ? "font-medium text-[color:var(--color-rose-ink)]" : "text-ink"}`}>
+              Inicio
+            </Link>
             {nav.brands.map((b) => (
               <div key={b.slug} className="relative" onMouseEnter={() => abrir(b.slug)}>
                 <Link
@@ -108,6 +111,9 @@ export function Header({ nav }: { nav: NavData }) {
                 {label}
               </Link>
             ))}
+            <Link href="/catalogo" className="inline-flex items-center gap-2 rounded-full border border-rose/70 px-3.5 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] text-wine transition hover:bg-wine hover:text-ivory">
+              Probador virtual <span className="rounded bg-rose px-1.5 py-0.5 text-[0.58rem] text-white">IA</span>
+            </Link>
           </nav>
 
           <Link href="/" aria-label="PLUS MODA, ir al inicio" className="justify-self-center text-center">
@@ -278,6 +284,7 @@ export function Header({ nav }: { nav: NavData }) {
 
               {[
                 ["/catalogo", `Catálogo (${nav.total})`],
+                ["/catalogo", "Probador virtual IA"],
                 ["/shop-the-look", "Shop the Look"],
                 ["/lookbook", "Lookbook"],
                 ["/tallas", "Cómo medirte"],
